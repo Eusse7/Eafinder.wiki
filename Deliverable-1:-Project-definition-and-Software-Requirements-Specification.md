@@ -4,28 +4,28 @@
 
 ## 1.1 Product Perspective
 
-### System Interfaces
+### a.) System Interfaces
 <!-- Describe interactions with external systems -->
 
-### User Interfaces
+### b.) User Interfaces
 <!-- Describe the user interface -->
 
-### Hardware Interfaces
+### c.) Hardware Interfaces
 <!-- Describe required hardware -->
 
-### Software Interfaces
+### d.) Software Interfaces
 <!-- Describe software dependencies -->
 
-### Communication Interfaces
+### e.) Communication Interfaces
 <!-- Describe communication protocols/APIs -->
 
-### Memory
+### f.) Memory
 <!-- Memory requirements -->
 
-### Operations
+### g.) Operations
 <!-- Operational environment -->
 
-### Site Adaptation Requirements
+### h.) Site Adaptation Requirements
 <!-- Deployment or installation considerations -->
 
 ---
@@ -47,37 +47,98 @@
 
 ## 1.4 Limitations
 
-### Regulatory Policies
+### a.) Regulatory Policies
 
-### Hardware Limitations
+### b.) Hardware Limitations
 
-### Interfaces to Other Applications
+### c.) Interfaces to Other Applications
 
-### Parallel Operation
+### d.) Parallel Operation
 
-### Audit Functions
+### e.) Audit Functions
 
-### Control Functions
+### f.) Control Functions
 
-### Communication Protocols
+### g.) Communication Protocols
 
-### Quality Requirements
+### h.) Quality Requirements
 
-### Criticality
+### i.) Criticality
 
-### Safety and Security
+### j.) Safety and Security
 
-### Physical/Mental Considerations
+### k.) Physical/Mental Considerations
 
 ---
 
 # 2. References
 
-| Reference | Description |
-|-----------|-------------|
+## Supporting Documents
+
+| Document | Description | Link |
+|----------|-------------|------|
+| Vision Board | Product vision and business goals | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+---
+
+## a.) Sample Input/Output
+
+### Input Examples
+
+| Function | Input |
+|----------|-------|
 | | |
 | | |
+
+### Output Examples
+
+| Function | Output |
+|----------|--------|
 | | |
+| | |
+
+---
+
+## b.) Supporting Information
+
+Include any additional information that helps understand the requirements, such as:
+
+- User surveys
+- Cost analysis
+- Business rules
+- Assumptions
+- Domain knowledge
+
+---
+
+## c.) Problem Description
+
+Describe the problem, opportunity, or need that the software addresses.
+
+---
+
+## d.) Packaging / Deployment Considerations
+
+Describe any special requirements related to:
+
+- Initial deployment
+- Security
+- Installation
+- Export restrictions (if any)
+
+---
+
+## Requirement Status
+
+State whether the information presented in this section **is** or **is not** considered part of the software requirements.
+
+Example:
+
+> The information contained in this section is provided as supporting documentation and is **not considered a software requirement unless explicitly referenced in Section 3.**
 
 ---
 
