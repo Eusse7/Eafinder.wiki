@@ -54,6 +54,8 @@ The product is deployed per environment (development, production) with all envir
 ## System Overview
 <img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
 
+## UML entity-relationship diagram
+
 ---
 
 ## 1.2 Product Functions
@@ -208,15 +210,15 @@ None.
 | FR09 | The system must cite where it got the information from, to ensure the response is trustworthy | Medium | HU09 |
 | FR10 | The system must only answer topics related to the university, to prevent generating false information or acting as a generic assistant | Medium | HU010 |
 | FR11 | The system must enforce a timeout to handle network failures in case the platform or a user closes the connection abruptly | Medium | HU011 |
-| FR12 | | | |
+| FR12 | The system must allow the administrator to upload new regulation files| Medium | HU012 |
 | FR13 | The system must allow the administrator to delete outdated regulations | Low | HU013 |
-| FR14 | | | |
-| FR15 | | | |
-| FR16 | | | |
-| FR17 | | | |
-| FR18 | | | |
-| FR19 | | | |
-| FR20 | | | |
+| FR14 | The system must allow users to dictate queries using a voice-to-text feature| Low | HU014 |
+| FR15 | The system must allow users to answer to thumbs up or thumbs down the generated answers by the system | Medium | HU015 |
+| FR16 | The system must show suggested FAQ prompts on the home page | Medium | HU016 |
+| FR17 | The system must show important academic dates and deadlines | Medium | HU017 |
+| FR18 | The system must allow the administrator to check the log of user questions that the AI could not answer | Low | HU018 |
+| FR19 | The system must allow the user to toggle between Light and Dark visual modes | Low | HU019 |
+| FR20 | The system must allow the administrator to enforce security and moderation filters on queries and answers | Medium | HU020 |
 
 ---
 
