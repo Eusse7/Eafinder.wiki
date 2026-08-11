@@ -254,23 +254,37 @@ Project link: https://github.com/Eusse7/Eafinder
 
 ## Weekly Meetings
 
-### Week 1
+### Week 5
 
-#### Member 1
+#### Member 1 : ANDRES EUSEE CHAVARRIA
 - What did you do last week?
 - What are you going to do this week?
 - Obstacles?
 
-#### Member 2
+#### Member 2 : JHON PULGARIN RESTREPO
 - What did you do last week?
 - What are you going to do this week?
 - Obstacles?
 
-#### Member 3
+#### Member 3 : JUAN ESTEBAN JIMENEZ CARDONA
 - What did you do last week?
 - What are you going to do this week?
 - Obstacles?
 
+#### Member 4 : JUAN JOSÉ ?
+- What did you do last week?
+- What are you going to do this week?
+- Obstacles?
+
+#### Member 5 : YESID HURTADO MONTOYA
+- What did you do last week?
+- What are you going to do this week?
+- Obstacles?
+
+#### Member 6 : SEBASTIAN VILLEGAS CALLE
+- What did you do last week?
+- What are you going to do this week?
+- Obstacles?
 ---
 
 ## Sprint Retrospective
