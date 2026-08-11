@@ -36,7 +36,7 @@
 ---
 
 ## System Overview
-<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/f28784b9-709d-43fd-9006-fda553441374" />
 
 ---
 
