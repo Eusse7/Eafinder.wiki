@@ -117,17 +117,15 @@ Include any additional information that helps understand the requirements, such 
 
 ## c.) Problem Description
 
-Describe the problem, opportunity, or need that the software addresses.
+All the information posted by Universidad EAFIT is decentralized across multiple websites, social media accounts, etc. This is a problem for students because it slows down access to information they need, forcing them to search through several disconnected sources or wait in line at administrative offices just to get a simple answer. We aim to build a chatbot that centralizes all of this data in a very clean and intuitive way.
 
 ---
 
 ## d.) Packaging / Deployment Considerations
 
-Describe any special requirements related to:
-
 - Initial deployment
 
-Depending on whether there's a computer to perform all the required AI-related pipeline calculations, we might just first deploy it locally so we can test it. We might use docker to speed up the deployment proccess.
+Depending on whether there's a computer to perform all the required AI-related pipeline calculations, we might just first deploy it locally so we can test it. We might use docker to speed up the deployment process.
 
 - Security
 
