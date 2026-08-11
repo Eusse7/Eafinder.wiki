@@ -54,7 +54,8 @@ The product is deployed per environment (development, production) with all envir
 ## System Overview
 <img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
 
-## UML entity-relationship diagram
+## UML activity diagram
+<img width="577" height="801" alt="image" src="https://github.com/user-attachments/assets/953f51a9-bed7-4d43-8f3f-71bd8f61619a" />
 
 ---
 
