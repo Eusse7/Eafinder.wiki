@@ -219,11 +219,11 @@ Example:
 
 ### Video Content Checklist
 
-- [ ] Project/Team name
-- [ ] Problem / Opportunity / Need
-- [ ] Team members
-- [ ] Proposed solution
-- [ ] Top 12 Functional Requirements
+- [x] Project/Team name
+- [x] Problem / Opportunity / Need
+- [x] Team members
+- [x] Proposed solution
+- [x] Top 12 Functional Requirements
 
 ---
 
@@ -231,7 +231,7 @@ Example:
 
 ## GitHub Project
 
-Project link:
+Project link: https://github.com/Eusse7/Eafinder
 
 ---
 
@@ -288,6 +288,6 @@ Project link:
 
 ## Class Assignments
 
-- [ ] Assignment 1
+- [X] Assignment 1
 - [ ] Assignment 2
 - [ ] Assignment 3
