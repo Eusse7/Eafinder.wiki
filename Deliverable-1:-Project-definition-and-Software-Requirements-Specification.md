@@ -126,17 +126,23 @@ Describe the problem, opportunity, or need that the software addresses.
 Describe any special requirements related to:
 
 - Initial deployment
+
+Depending on whether there's a computer to perform all the required AI-related pipeline calculations, we might just first deploy it locally so we can test it. We might use docker to speed up the deployment proccess.
+
 - Security
+
+The system should be user-amnesic. That is, the system should not retrain itself using the prompts from the students because the prompts made might contain sensitive data. Prompts will still be collected by the system so that the administrators can visualize the most searched queries nevertheless.
+
 - Installation
+
+The final user should not install anything. The final solution should be accessible via an URL since it would be a website.
+
 - Export restrictions (if any)
 
+None.
 ---
 
 ## Requirement Status
-
-State whether the information presented in this section **is** or **is not** considered part of the software requirements.
-
-Example:
 
 > The information contained in this section is provided as supporting documentation and is **not considered a software requirement unless explicitly referenced in Section 3.**
 
@@ -191,7 +197,7 @@ Example:
 | DB02 | The system must be able to delete outdated documents to support their removal in order to support FR13 |
 | DB03 | The system must record a version history of documents to support their updating in order to support FR13 |
 | DB04 | The system must store logs of the queries made by students in order to support FR05 |
-| DB05 | The system must allow documents to be indexed by category (enrollment, scholarships, calendar, graduation, student wellness, etc.) to better segment searches and classify what type of query has been made, for FR05 |
+| DB05 | The system must allow documents to be indexed by category (enrollment, scholarships, calendar, graduation, student wellness, etc.) to segment searches better and classify what type of query has been made, for FR05 |
 
 ---
 
