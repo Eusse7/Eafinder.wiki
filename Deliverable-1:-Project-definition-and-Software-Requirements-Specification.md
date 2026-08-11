@@ -148,19 +148,19 @@ Example:
 
 | ID | Requirement | Priority | Source |
 |----|-------------|----------|--------|
-| FR01 | El sistema debe permitir consultar los reglamentos de la universidad usando prompts en lenguaje natural | High | HU01 |
-| FR02 | El sistema debe permitir mostrar los pasos exactos para realizar trámites o acceder a servicios de la universidad | High | HU02 |
-| FR03 | El sistema debe permitir ser accedida mediante una página web centralizada  | High | HU03 |
-| FR04 | El sistema debe permitir que los administradores puedan cargar nuevos reglamentos, guías de trámites y contenidos institucionales en la base de conocimientos del chatbot| High | HU04 |
-| FR05 | El sistema debe permitir que los administradores puedan visualizar las preguntas y temas más frecuentes que realizan los estudiantes al chatbot| Low | HU05 |
-| FR06 | El sistema debe tener una interfaz de chat responsiva que se ajuste automáticamente a las dimensiones del dispositivo| Medium | HU06 |
-| FR07 | El sistema debe mostrarle al usuario un indicador visual mientras la IA genera una respuesta para saber que la solicitud esta siendo procesada y el sistema no ha fallado | Low | HU07 |
-| FR08 | El sistema debe procesar las consultas de los usuarios usando lenguaje natural sin necesidad de que los usuarios tengan que usar vocabulario técnico| High | HU08 |
-| FR09 | El sistema debe citar de dónde sacó la información para tener la seguridad de que la respuesta es verídica| Medium | HU09 |
-| FR10 | El sistema solo debe responder temas relacionados de la universidad para evitar que se genere información falsa o actúe como un asistente genérico | Medium | HU010 |
-| FR11 | El sistema debe forzar un timeout para manejar los fallos de red si es que la plataforma o un usuario cierra la conexión abruptamente | Medium | HU011 |
+| FR01 | The system must allow users to query the university's regulations using natural language prompts | High | HU01 |
+| FR02 | The system must display the exact steps to complete procedures or access university services | High | HU02 |
+| FR03 | The system must be accessible through a centralized web page | High | HU03 |
+| FR04 | The system must allow administrators to upload new regulations, procedure guides, and institutional content to the chatbot's knowledge base | High | HU04 |
+| FR05 | The system must allow administrators to view the most frequent questions and topics students ask the chatbot | Low | HU05 |
+| FR06 | The system must have a responsive chat interface that automatically adjusts to the device's screen size | Medium | HU06 |
+| FR07 | The system must show the user a visual indicator while the AI generates a response, so they know the request is being processed and the system hasn't failed | Low | HU07 |
+| FR08 | The system must process user queries using natural language, without requiring users to use technical vocabulary | High | HU08 |
+| FR09 | The system must cite where it got the information from, to ensure the response is trustworthy | Medium | HU09 |
+| FR10 | The system must only answer topics related to the university, to prevent generating false information or acting as a generic assistant | Medium | HU010 |
+| FR11 | The system must enforce a timeout to handle network failures in case the platform or a user closes the connection abruptly | Medium | HU011 |
 | FR12 | | | |
-| FR13 | El sistema debe permitir al administrador borrar reglamentos antiguos| Low | HU013 |
+| FR13 | The system must allow the administrator to delete outdated regulations | Low | HU013 |
 | FR14 | | | |
 | FR15 | | | |
 | FR16 | | | |
@@ -175,11 +175,11 @@ Example:
 
 | ID | Requirement |
 |----|-------------|
-| UR01 | La interfaz debe aplicar buenas prácticas de UI/UX. Es decir, debe ser intuitiva |
-| UR02 | La interfaz debe ser responsiva y funcionar en cualquier disponitivo razonable (como celular y computador)|
-| UR03 | La pantalla de inicio debe ofrecer categorias de acceso rápido usando un navbar o un hamburger menu |
-| UR04 | El sistema debe mostrar un indicador visual mientras procesa una consulta |
-| UR05 | Las respuestas deben usar lenguaje no ténico y en español |
+| UR01 | The interface must apply good UI/UX practices. That is, it must be intuitive |
+| UR02 | The interface must be responsive and work on any reasonable device (such as phones and computers) |
+| UR03 | The home screen must offer quick-access categories using a navbar or a hamburger menu |
+| UR04 | The system must show a visual indicator while processing a query |
+| UR05 | All responses must use non-technical language and be in Spanish |
 
 ---
 
@@ -187,11 +187,11 @@ Example:
 
 | ID | Requirement |
 |----|-------------|
-| DB01 | El sistema debe almacenar la metadata de cada documento para permitir la citación (fuente, sección, fecha de consulta, etc.) para poder llevar a cabo FR09 |
-| DB02 | El sistema debe poder eliminar documentos obsoletos para soportar su eliminación para poder llevar a cabo FR13 |
-| DB03 | El sistema debe registrar un historial de versiones de los documentos para soportar su actualización para poder llevar a cabo FR13|
-| DB04 | El sistema debe almacenar logs de las consultas realizadas de los estudiantes para poder llevar a cabo FR05|
-| DB05 | El sistema debe permitir indexar documentos por categoría (matricula, becas, calendario, grado, bienester, etc.) para segmentar mejor las búsquedas y clasificar qué tipo de consulta ha sido realizada para FR05|
+| DB01 | The system must store each document's metadata to enable citation (source, section, date accessed, etc.) in order to support FR09 |
+| DB02 | The system must be able to delete outdated documents to support their removal in order to support FR13 |
+| DB03 | The system must record a version history of documents to support their updating in order to support FR13 |
+| DB04 | The system must store logs of the queries made by students in order to support FR05 |
+| DB05 | The system must allow documents to be indexed by category (enrollment, scholarships, calendar, graduation, student wellness, etc.) to better segment searches and classify what type of query has been made, for FR05 |
 
 ---
 
@@ -199,11 +199,11 @@ Example:
 
 | ID | Constraint |
 |----|------------|
-| C01 | El frontend debe desarrollarse en Angular |
-| C02 | El backend y la pipeline del RAG deben desarrollarse en Python |
-| C03 | Se debe usar una base de datos relacional|
-| C04 | El sistema debe responder solo y solamente en español |
-| C05 | El desarrollo debe ajustarse al cronograma académico del curso mediante los sprints |
+| C01 | The frontend must be made in Angular |
+| C02 | The backend and the AI pipeline must be made in Python |
+| C03 | The use of nonrelational databases is forbidden |
+| C04 | The system must only answer in Spanish |
+| C05 | All deliveries must meet the deadlines established in the course schedule |
 
 ---
 
