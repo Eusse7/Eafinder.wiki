@@ -3,30 +3,44 @@
 # 1. Introduction
 
 ## 1.1 Product Perspective
+The product, hereafter **EAFIT Regulations Assistant** `Eafinder`, is a web-based conversational assistant (AI chatbot) that answers questions about **one** institutional document: the *Reglamento académico de los programas de pregrado* of Universidad EAFIT. Answers are generated exclusively from the indexed version of that regulation in force (retrieval-augmented generation), and every answer cites the article it was derived from. Any question the regulation does not cover — fees, calendar dates, the operational execution of a procedure in an institutional system, or a student's individual academic situation — is out of scope by design, and is answered with an explicit statement of that limitation plus a referral to the corresponding official channel.
 
+The product is **not a standalone system**: it is an element of the larger **EAFIT digital ecosystem**, in which it acts as a *read-only orientation layer* placed in front of already existing institutional assets. It does not replace, duplicate, or perform transactions in any institutional system of record. Its role in the larger system is:
+
+| Larger-system element | Relationship to this product | Direction |
+|---|---|---|
+| EAFIT public web portal (`eafit.edu.co`), *Reglamentos* and *Servicios en línea* sections | Source of the official regulation file and of the institutional links surfaced to users | Inbound (content), outbound (links) |
+| *Reglamento académico de los programas de pregrado* (file, versioned) | The **entire** corpus ingested, embedded and indexed by the product | Inbound |
+| Academic calendar, fee schedules, procedure manuals | **Explicitly excluded from the corpus.** Referenced by link as the authoritative source for what the assistant will not answer | Outbound link only |
+| **Epik** (student academic system) | Referenced and deep-linked as the place where the user actually executes procedures. No data exchange | Outbound link only |
+| **EAFIT Interactiva** (LMS), **OnBase AyR** (academic requests), library, payment portals | Referenced and deep-linked when a question falls outside the regulation | Outbound link only |
+| Institutional identity provider (SSO) | **Not used.** The product implements no end-user accounts, authentication or role management; maintenance functions are protected at deployment level instead (see d, and the constraint in 1.4-f) | — |
+| External AI provider (LLM + embeddings) | Third-party service consumed over the public Internet to produce embeddings and generate answers | Outbound |
+| Browser speech-recognition service | Optional third-party service used, where the browser provides it, to transcribe dictated questions | Outbound |
+| Human support channels (Admisiones y Registro, Línea de Servicio, Decanaturas) | Referral target whenever the assistant cannot answer from the regulation | Outbound (referral) |
 ### a.) System Interfaces
-<!-- Describe interactions with external systems -->
+The product interfaces with (i) the external AI provider API for embedding generation and answer generation; (ii) a vector store for semantic retrieval; (iii) a relational store for anonymous query events, knowledge-gap records and feedback; (iv) an object/document store holding the regulation file and its version metadata; (v) the EAFIT public portal and transactional systems by hyperlink only — no read or write API integration is in scope; (vi) optionally, the browser's speech-recognition service for voice input. No interface with an identity provider exists, since the product manages no user accounts.
 
 ### b.) User Interfaces
-<!-- Describe the user interface -->
+Public chat interface hosted on a single centralized entry point, providing free-text input, optional voice dictation, progressive answer rendering, a processing indicator, error and retry handling, suggested starter prompts, per-answer citations with access to the literal article text, per-answer feedback controls, a light/dark theme toggle and a permanent informative-only notice — requiring no registration or sign-in of any kind;
 
 ### c.) Hardware Interfaces
-<!-- Describe required hardware -->
+The product requires no dedicated or specialized hardware and defines no low-level hardware interface. It executes on commodity cloud compute. On the client side it targets standard consumer hardware — smartphones, tablets, laptops and desktops — using the browser's standard input devices (touchscreen, keyboard, pointer) and, optionally, the device microphone for voice dictation, accessed exclusively through the browser's permission-gated speech-recognition interface, with the captured audio never stored by the product. No camera, printer or biometric device is used.
 
 ### d.) Software Interfaces
-<!-- Describe software dependencies -->
+(i) Client browsers: current and previous major versions of Chrome, Edge, Safari and Firefox, plus their local storage for the device-level display preference; (ii) AI provider: HTTPS/JSON API for chat completions, embeddings and, where available, content moderation; (iii) vector store; (iv) relational database; (v) text-extraction components for PDF and DOCX ingestion; (vi) the browser speech-recognition interface where the browser provides it, the product degrading gracefully to text-only input where it does not; (vii) observability components for logging and metrics; (viii) a deployment-level access control mechanism supplied by the hosting platform for the maintenance interface, in place of an authentication component built into the product. Every external software dependency is consumed through an internal interface (adapter) so that a substitution — notably of the AI provider — does not propagate to the rest of the system. Concrete product and version selections are and will be recorded in the architecture documentation.
 
 ### e.) Communication Interfaces
-<!-- Describe communication protocols/APIs -->
+All communication uses TCP/IP over the public Internet. Browser-to-backend traffic uses HTTP/1.1 or HTTP/2 over TLS 1.2 or higher, with JSON payloads over a REST interface; incremental answer delivery, if implemented, uses Server-Sent Events or WebSockets. Backend-to-provider traffic uses HTTPS/REST with bearer-token authentication, request timeouts and retry with exponential backoff. Outbound institutional links use standard HTTPS URLs.
 
 ### f.) Memory
-<!-- Memory requirements -->
+No hard memory ceiling is imposed by the target environment; the driving factors are the corpus size and the model context window. Indicative constraints: the vector index grows approximately linearly with corpus size, and a single regulation yields on the order of hundreds to a few thousand fragments, well within the free or low tiers of managed vector stores; the number of retrieved fragments per query is bounded so that the assembled prompt stays inside the provider's context window
 
 ### g.) Operations
-<!-- Operational environment -->
+The public assistant is designed for unattended, anonymous self-service operation, continuously available and with demand peaks concentrated in registration, withdrawal, grade-reporting and graduation-request periods defined by the academic calendar. Maintenance operations — ingestion, version replacement and re-indexing — are performed on demand by the knowledge base maintainer, typically in business hours, and follow the institutional cycle by which the regulation is amended and published, which is infrequent (on the order of once per academic period or less). Operational needs include backup and restore of the regulation store and the operational database, the ability to rebuild the vector index from the stored file, monitoring of provider availability and cost, and logging sufficient to audit both maintenance actions and answer traceability.
 
 ### h.) Site Adaptation Requirements
-<!-- Deployment or installation considerations -->
+The product is deployed per environment (development, production) with all environment-specific values supplied as external configuration rather than code: base URL and institutional subdomain, maintenance-interface access secret, AI provider and model identifiers plus credentials, vector store and database endpoints, retrieval relevance threshold and moderation thresholds, usage rate limits, log retention period, response language, system prompt and limitation messages, the catalog of referral links for out-of-scope topics, and the set of suggested starter prompts. Visual identity (logo, palette, typography) is parameterized to comply with EAFIT's brand guidelines. Adapting the assistant to a different regulatory corpus — for example graduate programs, or another regulation — shall require only content ingestion and configuration, not source-code modification.
 ---
 
 ## Block Diagram
@@ -36,23 +50,56 @@
 ---
 
 ## System Overview
-<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/f28784b9-709d-43fd-9006-fda553441374" />
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
 
 ---
 
 ## 1.2 Product Functions
 
-<!-- Brief description of the main functionalities -->
+Identifiers in brackets trace each function to its user story.
+
+Consultation
+
+- Answers free-text questions about the student regulation, grounded strictly in the indexed version in force [US01].
+- Uses the previous questions and answers of the current conversation to resolve follow-up questions; nothing is carried over from an earlier conversation [US01].
+- Tolerates typos, colloquial wording and phrasing variations, so different formulations of one question retrieve the same article [US08].
+- Cites regulation title, version in force and article; shows the literal text of that article and links to the official document at the cited page [US09].
+- Explains the conditions, requirements and time limits the regulation sets for an academic procedure, reproducing time limits as the regulation words them, without stating fees, calendar dates or steps inside institutional systems [US04].
+- Distinguishes three cases and answers each differently — outside the university domain, about the university but not covered by the regulation, and covered by the regulation — never stating rules absent from the retrieved context, and always offering the official channel when it cannot answer [US10].
+- Displays a permanent notice that its answers are informative and that official interpretation rests with the competent institutional body [US21].
+- Moderates both the incoming question and the generated answer [US20].
+
+Interaction
+
+- Publishes the assistant on a single centralized entry point that also gathers links to essential institutional portals [US03].
+- Adapts to mobile, tablet and desktop viewports without horizontal scrolling [US06].
+- Shows a processing indicator until the answer starts rendering [US07].
+- Reports connection and server errors in comprehensible terms and offers to retry [US11].
+- Offers suggested starter prompts, all answerable from the regulation [US16].
+- Switches between light and dark themes, keeping the preference on the device [US19].
+- Accepts dictated questions where the browser supports it, allowing review before sending [US14].
+- Keeps the current conversation in the browser so it survives a page reload, and does not persist it beyond the browsing session [US01].
+- Lets the user rate each answer and add an optional comment on a negative rating [US15].
+
+Corpus and monitoring — performed by the development team; the product exposes no administrative screen
+
+- Ingests the regulation file (PDF or DOCX), validating that it contains extractable text, and indexes it, recording its version and effective date [US12, US02].
+- Registers a new version as the one in force and retires the previous one, keeping it out of retrieval but available for traceability [US13].
+- Records anonymous query events and feedback in the database — question, date, classification, relevance score, cited articles, rating — so usage can be analysed [US05, US15].
+- Flags and stores the questions it could not answer, distinguishing out of domain from in domain without source, so content gaps can be prioritized [US18].
 
 ---
 
 ## 1.3 User Characteristics
 
 ### Primary Users
-### Secondary Users
-### Technical Skills
-### Accessibility Considerations
+Adults of roughly 17–26 years, Spanish speakers, with high digital literacy and no need for training to use a chat, but low familiarity with normative language: they do not know the regulation's structure, its article numbering or its exact vocabulary ("cancelación extemporánea", "prueba académica", "homologación"), so they ask colloquially and imprecisely, often from a phone and under the pressure of an approaching deadline or an already-materialized problem. This demands tolerance to typos, a mobile-first layout, short answers with a path to the official text, and a neutral tone.
 
+### Secondary Users
+Other campus users — prospective students, applicants, families, faculty and staff. Heterogeneous in age and digital skill, without institutional credentials and without knowing where each piece of information lives on the university's websites. A large share of their questions will fall outside the regulation, which makes the wording of the out-of-scope message and its referral link decisive for this group.
+
+### Accessibility Considerations
+The audience includes people with low vision or visual fatigue (light/dark theme with sufficient contrast, respect for the text size set in the browser or operating system, no reliance on colour alone), reduced motor precision on touchscreens (adequate touch targets, with voice dictation as an extra accommodation), and reading or cognitive difficulties (short structured answers, numbered steps, plain language instead of jargon). Screen-reader compatibility and keyboard operability are required. Interface language: Spanish
 ---
 
 ## 1.4 Limitations
