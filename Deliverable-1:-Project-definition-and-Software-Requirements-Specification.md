@@ -33,6 +33,10 @@
 
 <img width="1068" height="420" alt="image" src="https://github.com/user-attachments/assets/0242736e-8653-4a14-af9d-fd2d76e0e413" />
 
+---
+
+## System Overview
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
 
 ---
 
@@ -142,12 +146,6 @@ The final user should not install anything. The final solution should be accessi
 - Export restrictions (if any)
 
 None.
-
----
-
-## System Overview
-<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
-
 
 ---
 
