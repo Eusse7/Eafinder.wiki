@@ -102,6 +102,7 @@ Other campus users — prospective students, applicants, families, faculty and s
 
 ### Accessibility Considerations
 The audience includes people with low vision or visual fatigue (light/dark theme with sufficient contrast, respect for the text size set in the browser or operating system, no reliance on colour alone), reduced motor precision on touchscreens (adequate touch targets, with voice dictation as an extra accommodation), and reading or cognitive difficulties (short structured answers, numbered steps, plain language instead of jargon). Screen-reader compatibility and keyboard operability are required. Interface language: Spanish
+
 ---
 
 ## 1.4 Limitations
