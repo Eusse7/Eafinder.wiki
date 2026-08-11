@@ -239,16 +239,16 @@ Project link: https://github.com/Eusse7/Eafinder
 
 | Priority | Requirement ID | Description |
 |----------|----------------|-------------|
-| 1 | FR__ | |
-| 2 | FR__ | |
-| 3 | FR__ | |
-| 4 | FR__ | |
-| 5 | FR__ | |
-| 6 | FR__ | |
-| 7 | FR__ | |
-| 8 | FR__ | |
-| 9 | FR__ | |
-| 10 | FR__ | |
+| 1 | FR01 | The system must allow users to query the university's regulations using natural language prompts |
+| 2 | FR02 | The system must display the exact steps to complete procedures or access university services |
+| 3 | FR03 | The system must be accessible through a centralized web page |
+| 4 | FR04 | The system must allow administrators to upload new regulations, procedure guides, and institutional content to the chatbot's knowledge base |
+| 5 | FR08 | The system must process user queries using natural language, without requiring users to use technical vocabulary |
+| 6 | FR06 | The system must have a responsive chat interface that automatically adjusts to the device's screen size |
+| 7 | FR09 | The system must cite where it got the information from, to ensure the response is trustworthy |
+| 8 | FR10 | The system must only answer topics related to the university, to prevent generating false information or acting as a generic assistant |
+| 9 | FR11 | The system must enforce a timeout to handle network failures in case the platform or a user closes the connection abruptly |
+| 10 | FR13 | The system must allow the administrator to delete outdated regulations |
 
 ---
 
