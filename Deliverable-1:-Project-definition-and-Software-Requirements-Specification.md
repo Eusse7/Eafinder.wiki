@@ -140,6 +140,11 @@ None.
 ## Requirement Status
 
 > The information contained in this section is provided as supporting documentation and is **not considered a software requirement unless explicitly referenced in Section 3.**
+---
+
+## System Overview
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/c7bc03b6-fbd1-4553-8ece-cb4c4f482601" />
+
 
 ---
 
