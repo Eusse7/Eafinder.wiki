@@ -141,8 +141,6 @@ The final user should not install anything. The final solution should be accessi
 
 None.
 
----
-
 ## Requirement Status
 
 > The information contained in this section is provided as supporting documentation and is **not considered a software requirement unless explicitly referenced in Section 3.**
