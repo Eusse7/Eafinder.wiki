@@ -77,11 +77,9 @@
 
 | Document | Description | Link |
 |----------|-------------|------|
-| Vision Board | Product vision and business goals | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Vision Board | Product vision and business goals | https://github.com/Eusse7/Eafinder/blob/main/Visi%C3%B3n/visio%CC%81n%20.pdf |
+| Mockup #1 | The first mockup of the project, made in Figma | https://tweet-digest-52810647.figma.site/ |
+| Backlog | Contains all the user stories | https://github.com/users/Eusse7/projects/3/views/6 |
 
 ---
 
@@ -91,15 +89,15 @@
 
 | Function | Input |
 |----------|-------|
-| | |
-| | |
+| Regulation inquiry | What are the requirements for the "Talento" scholarship (beca Talento)?|
+| Administrative procedure guide | How do I request a "paz y salvo" certificate (clearance certificate)? |
 
 ### Output Examples
 
 | Function | Output |
 |----------|--------|
-| | |
-| | |
+| Regulation inquiry | Text response with the scholarship requirements + source citation |
+| Administrative procedure guide | Numbered steps for the procedure + reference link/document |
 
 ---
 
