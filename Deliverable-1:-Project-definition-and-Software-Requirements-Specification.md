@@ -42,6 +42,7 @@ The public assistant is designed for unattended, anonymous self-service operatio
 ### h.) Site Adaptation Requirements
 
 The product is deployed per environment (development, production) with all environment-specific values supplied as external configuration rather than code: base URL and institutional subdomain, maintenance-interface access secret, AI provider and model identifiers plus credentials, vector store and database endpoints, retrieval relevance threshold and moderation thresholds, usage rate limits, log retention period, response language, system prompt and limitation messages, the catalog of referral links for out-of-scope topics, and the set of suggested starter prompts. Visual identity (logo, palette, typography) is parameterized to comply with EAFIT's brand guidelines. Adapting the assistant to a different regulatory corpus — for example graduate programs, or another regulation — shall require only content ingestion and configuration, not source-code modification.
+
 ---
 
 ## Block Diagram
