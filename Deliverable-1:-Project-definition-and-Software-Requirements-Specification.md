@@ -27,6 +27,12 @@
 
 ### h.) Site Adaptation Requirements
 <!-- Deployment or installation considerations -->
+---
+
+## Block Diagram
+
+<img width="1268" height="620" alt="image" src="https://github.com/user-attachments/assets/0242736e-8653-4a14-af9d-fd2d76e0e413" />
+
 
 ---
 
