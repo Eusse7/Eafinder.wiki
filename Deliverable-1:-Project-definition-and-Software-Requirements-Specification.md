@@ -150,17 +150,17 @@ Example:
 |----|-------------|----------|--------|
 | FR01 | El sistema debe permitir consultar los reglamentos de la universidad usando prompts en lenguaje natural | High | |
 | FR02 | El sistema debe permitir mostrar los pasos exactos para realizar trámites o acceder a servicios de la universidad | High | |
-| FR03 | El sistema debe permitir ser accedida mediante una página web centralizada  | Medium | |
-| FR04 | El sistema debe permitir que los administradores puedan cargar nuevos reglamentos, guías de trámites y contenidos institucionales en la base de conocimientos del chatbot| Medium | |
-| FR05 | El sistema debe permitir que los administradores puedan visualizar las preguntas y temas más frecuentes que realizan los estudiantes al chatbot| | |
-| FR06 | El sistema debe tener una interfaz de chat responsiva que se ajuste automáticamente a las dimensiones del dispositivo| | |
-| FR07 | El sistema debe mostrarle al usuario un indicador visual mientras la IA genera una respuesta para saber que la solicitud esta siendo procesada y el sistema no ha fallado | | |
-| FR08 | El sistema debe procesar las consultas de los usuarios usando lenguaje natural sin necesidad de que los usuarios tengan que usar vocabulario técnico| | |
-| FR09 | El sistema debe citar de dónde sacó la información para tener la seguridad de que la respuesta es verídica| | |
-| FR10 | El sistema solo debe responder temas relacionados de la universidad para evitar que se genere información falsa o actúe como un asistente genérico | | |
-| FR11 | El sistema debe forzar un timeout para manejar los fallos de red si es que la plataforma o un usuario cierra la conexión abruptamente | | |
+| FR03 | El sistema debe permitir ser accedida mediante una página web centralizada  | High | |
+| FR04 | El sistema debe permitir que los administradores puedan cargar nuevos reglamentos, guías de trámites y contenidos institucionales en la base de conocimientos del chatbot| High | |
+| FR05 | El sistema debe permitir que los administradores puedan visualizar las preguntas y temas más frecuentes que realizan los estudiantes al chatbot| Low | |
+| FR06 | El sistema debe tener una interfaz de chat responsiva que se ajuste automáticamente a las dimensiones del dispositivo| Medium | |
+| FR07 | El sistema debe mostrarle al usuario un indicador visual mientras la IA genera una respuesta para saber que la solicitud esta siendo procesada y el sistema no ha fallado | Low | |
+| FR08 | El sistema debe procesar las consultas de los usuarios usando lenguaje natural sin necesidad de que los usuarios tengan que usar vocabulario técnico| High | |
+| FR09 | El sistema debe citar de dónde sacó la información para tener la seguridad de que la respuesta es verídica| Medium | |
+| FR10 | El sistema solo debe responder temas relacionados de la universidad para evitar que se genere información falsa o actúe como un asistente genérico | Medium | |
+| FR11 | El sistema debe forzar un timeout para manejar los fallos de red si es que la plataforma o un usuario cierra la conexión abruptamente | Medium | |
 | FR12 | | | |
-| FR13 | El sistema debe permitir al administrador borrar reglamentos antiguos| | |
+| FR13 | El sistema debe permitir al administrador borrar reglamentos antiguos| Low | |
 | FR14 | | | |
 | FR15 | | | |
 | FR16 | | | |
