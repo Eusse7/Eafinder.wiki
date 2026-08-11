@@ -107,27 +107,19 @@ The audience includes people with low vision or visual fatigue (light/dark theme
 
 ## 1.4 Limitations
 
-### a.) Regulatory Policies
-
-### b.) Hardware Limitations
-
-### c.) Interfaces to Other Applications
-
-### d.) Parallel Operation
-
-### e.) Audit Functions
-
-### f.) Control Functions
-
-### g.) Communication Protocols
-
-### h.) Quality Requirements
-
-### i.) Criticality
-
-### j.) Safety and Security
-
-### k.) Physical/Mental Considerations
+| | Limitation |
+|---|---|
+| **a) Regulatory policies** | Storing questions and feedback is subject to Law 1581 of 2012 and Decree 1377 of 2013 (*habeas data*) and to EAFIT's data-treatment policy: records must be anonymous, minimized and retained for a declared period. The AI provider's terms must allow institutional use and exclude reuse of submitted content for training. Voice dictation depends on a browser service that may transcribe on vendor servers, so it stays optional and stores no audio. The regulation is institutional intellectual property: it may be quoted and cited but not misrepresented. **Answers are informative, not binding** — official interpretation rests with the competent institutional bodies, and the assistant does not replace existing channels. WCAG 2.1 AA is the accessibility target |
+| **b) Hardware limitations** | Free or low-cost tiers of an academic project cap compute, storage, request rate and monthly spend; the provider imposes token and rate limits and a maximum context window that bounds retrieved text plus carried conversation. Latency is dominated by the provider. No GPU capacity, so no self-hosted model |
+| **c) Interfaces to other applications** | No read or write access to Epik, OnBase AyR, Interactiva or payment platforms: integration is hyperlinks only, so answers cannot be personalized with enrolment, grade or financial data. The regulation is not consumed through an API but curated manually, so the indexed file may lag behind the published version until the team updates it. The academic calendar and fee schedules are not integrated by design |
+| **d) Parallel operation** | The assistant coexists with the institutional website and human channels, and any divergence resolves in favour of the official source. Simultaneous conversations must not contaminate each other's context. Registering a new version must never leave answers mixing two versions, and a failed indexing run must leave the previous version serving queries |
+| **e) Audit functions** | Every answer must be traceable to its retrieved fragments and to the version in force when it was produced, which requires **retaining retired versions instead of deleting them**. Corpus updates must be timestamped and recorded. Feedback and gap records must link to the question and the cited article without identifying who asked |
+| **f) Control functions** | There are no user accounts, authentication or roles; consequently the public interface exposes no operation able to alter the corpus or the configuration, and every change is made through the database or the deployment. The generation flow has a fixed order of control points: input moderation, rate limiting, scope evaluation, retrieval, relevance thresholding, grounded generation, output moderation, citation. Without a fragment above the threshold the system must state the limitation instead of answering |
+| **g) Signal handshake protocols** | Not applicable at signal level (no serial or industrial devices). The equivalent constraints are the HTTP request/response cycle with standard status codes, TLS negotiation, bearer-token authentication, bounded timeouts with exponential-backoff retry, and idempotent handling of a retried question so one query is not billed or logged twice |
+| **h) Quality requirements** | Availability during academic peaks, a response time that keeps the conversation usable, and above all **verifiable grounding**: a defined proportion of answers over an agreed evaluation set must be correct and cite the right article, and no answer may appear without a source. Reliability depends on a third party the team cannot repair, so failure must degrade gracefully. Maintainability is constrained by provider replaceability and by a corpus that changes independently of releases `[TBD: numeric targets in section 3]` |
+| **i) Criticality** | Not safety-critical, but **consequential academically and reputationally**: a wrong or outdated answer about time limits, academic probation, withdrawal or graduation can cost a student a semester or a right, and since the assistant carries the university's name, an invented answer is attributed to EAFIT. This ranks citation, refusal of out-of-scope questions, retirement of superseded versions and the informative notice above conversational fluency or coverage |
+| **j) Safety and security** | Collect no personal data and no user identifier; keep credentials and API keys out of the repository; expose no corpus-altering operation publicly, since an open upload would let a third party poison the knowledge base of an assistant bearing the university's name; treat the ingested file as untrusted input, because embedded text can attempt prompt injection; resist jailbreak attempts; rate-limit per origin, which is the only cost and abuse containment available without accounts; encrypt all traffic; store no audio; never disclose configuration or system prompts. Moderation applies to input and output |
+| **k) Physical/mental considerations** | Accommodate visual fatigue and low vision, reduced motor precision, and reading or cognitive load, with no time limit imposed on the interaction. Many consultations arise from stressful situations — academic probation, sanctions, financial difficulty, loss of enrolment — so wording must be neutral and non-judgemental, refusals must never be dead ends, and questions touching on mental health, harassment or discrimination must be routed to institutional support channels rather than answered by the model |
 
 ---
 
