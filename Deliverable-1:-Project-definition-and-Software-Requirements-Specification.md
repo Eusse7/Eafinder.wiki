@@ -271,7 +271,7 @@ Project link: https://github.com/Eusse7/Eafinder
 - What are you going to do this week?
 - Obstacles?
 
-#### Member 4 : JUAN JOSÉ ?
+#### Member 4 : JUAN JOSÉ GARCIA URREGO
 - What did you do last week?
 - What are you going to do this week?
 - Obstacles?
