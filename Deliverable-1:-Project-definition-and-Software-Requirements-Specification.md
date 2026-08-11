@@ -175,11 +175,11 @@ Example:
 
 | ID | Requirement |
 |----|-------------|
-| UR01 | |
-| UR02 | |
-| UR03 | |
-| UR04 | |
-| UR05 | |
+| UR01 | La interfaz debe aplicar buenas prácticas de UI/UX. Es decir, debe ser intuitiva |
+| UR02 | La interfaz debe ser responsiva y funcionar en cualquier disponitivo razonable (como celular y computador)|
+| UR03 | La pantalla de inicio debe ofrecer categorias de acceso rápido usando un navbar o un hamburger menu |
+| UR04 | El sistema debe mostrar un indicador visual mientras procesa una consulta |
+| UR05 | Las respuestas deben usar lenguaje no ténico y en español |
 
 ---
 
@@ -187,11 +187,11 @@ Example:
 
 | ID | Requirement |
 |----|-------------|
-| DB01 | |
-| DB02 | |
-| DB03 | |
-| DB04 | |
-| DB05 | |
+| DB01 | El sistema debe almacenar la metadata de cada documento para permitir la citación (fuente, sección, fecha de consulta, etc.) para poder llevar a cabo FR09 |
+| DB02 | El sistema debe poder eliminar documentos obsoletos para soportar su eliminación para poder llevar a cabo FR13 |
+| DB03 | El sistema debe registrar un historial de versiones de los documentos para soportar su actualización para poder llevar a cabo FR13|
+| DB04 | El sistema debe almacenar logs de las consultas realizadas de los estudiantes para poder llevar a cabo FR05|
+| DB05 | El sistema debe permitir indexar documentos por categoría (matricula, becas, calendario, grado, bienester, etc.) para segmentar mejor las búsquedas y clasificar qué tipo de consulta ha sido realizada para FR05|
 
 ---
 
@@ -199,11 +199,11 @@ Example:
 
 | ID | Constraint |
 |----|------------|
-| C01 | |
-| C02 | |
-| C03 | |
-| C04 | |
-| C05 | |
+| C01 | El frontend debe desarrollarse en Angular |
+| C02 | El backend y la pipeline del RAG deben desarrollarse en Python |
+| C03 | Se debe usar una base de datos relacional|
+| C04 | El sistema debe responder solo y solamente en español |
+| C05 | El desarrollo debe ajustarse al cronograma académico del curso mediante los sprints |
 
 ---
 
