@@ -283,7 +283,7 @@ None.
 
 ## GitHub Project
 
-Project link: https://github.com/Eusse7/Eafinder
+Project link: https://github.com/Eusse7/Eafinder/projects
 
 ---
 
