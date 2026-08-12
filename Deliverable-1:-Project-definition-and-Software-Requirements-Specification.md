@@ -309,46 +309,109 @@ Project link: https://github.com/Eusse7/Eafinder/projects
 ### Week 5
 
 #### Member 1 : ANDRES EUSEE CHAVARRIA
-- What did you do last week?
-- What are you going to do this week?
-- Obstacles?
+
+- **What did you do last week?**
+
+  Worked on the project documentation and helped define the system architecture.
+
+- **What are you going to do this week?**
+
+  Support the development of the SRS and review functional requirements.
+
+- **Obstacles?**
+
+  No major obstacles.
 
 #### Member 2 : JHON PULGARIN RESTREPO
-- What did you do last week?
-- What are you going to do this week?
-- Obstacles?
+
+- **What did you do last week?**
+
+  Designed the chatbot architecture, prepared the presentation, and drafted the SRS document. Did block diagram.
+
+- **What are you going to do this week?**
+
+  Continue writing the requirements specification and improve the project documentation.
+
+- **Obstacles?**
+
+  Organizing and prioritizing the software requirements.
 
 #### Member 3 : JUAN ESTEBAN JIMENEZ CARDONA
-- What did you do last week?
-- What are you going to do this week?
-- Obstacles?
+
+- **What did you do last week?**
+
+  Contributed to defining the project requirements and researching AI chatbot solutions.
+
+- **What are you going to do this week?**
+
+  Review the requirements and help validate the proposed solution.
+
+- **Obstacles?**
+
+  None at the moment.
 
 #### Member 4 : JUAN JOSÉ GARCIA URREGO
-- What did you do last week?
-- What are you going to do this week?
-- Obstacles?
+
+- **What did you do last week?**
+
+  Collaborated on the product vision and requirement analysis.
+
+- **What are you going to do this week?**
+
+  Assist with the documentation and prepare presentation materials.
+
+- **Obstacles?**
+
+  Coordinating meeting schedules.
 
 #### Member 5 : YESID HURTADO MONTOYA
-- What did you do last week?
-- What are you going to do this week?
-- Obstacles?
+
+- **What did you do last week?**
+
+  Reviewed institutional information sources and helped organize project content.
+
+- **What are you going to do this week?**
+
+  Continue supporting documentation and verify project requirements.
+
+- **Obstacles?**
+
+  No significant obstacles.
 
 #### Member 6 : SEBASTIAN VILLEGAS CALLE
-- What did you do last week?
-- What are you going to do this week?
-- Obstacles?
+
+- **What did you do last week?**
+
+  Participated in requirement discussions and reviewed the proposed system design. Design of the UML diagram.
+
+- **What are you going to do this week?**
+
+  Help refine the requirements and review the final documentation.
+
+- **Obstacles?**
+
+  None.
+
 ---
 
 ## Sprint Retrospective
 
 ### Continue Doing
-- 
+
+- Maintaining clear communication during team meetings.
+- Collaborating on documentation and requirement analysis.
+- Sharing progress regularly.
 
 ### Start Doing
-- 
+
+- Define tasks earlier in the sprint.
+- Increase testing and requirement reviews.
+- Schedule more frequent follow-up meetings.
 
 ### Stop Doing
-- 
+
+- Delaying task updates.
+- Duplicating work between team members.
 
 ---
 
