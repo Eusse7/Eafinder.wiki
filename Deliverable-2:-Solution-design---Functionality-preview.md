@@ -119,7 +119,8 @@ The main interface allows users to enter questions in natural language and recei
 - Send button
 - Source/reference information when applicable
 
-![Main Chat Interface](./images/main-chat.png)
+<img width="1500" height="550" alt="image" src="https://github.com/user-attachments/assets/c627f9a4-c2b2-49a5-ae11-43a117b08ca0" />
+<img width="1500" height="550" alt="image" src="https://github.com/user-attachments/assets/ee541985-6d64-4d26-aa61-5a93b2be97a4" />
 
 ---
 
