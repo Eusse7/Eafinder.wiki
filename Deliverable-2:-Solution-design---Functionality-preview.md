@@ -89,13 +89,12 @@ The model supports the management of institutional documents, their content, con
 | **Message** | Represents an individual message exchanged during a conversation. |
 | **Source** | Represents the institutional document or document segment used to support a response. |
 
-<img width="417" height="73" alt="image" src="https://github.com/user-attachments/assets/4f051d56-86b3-42b4-8f5e-5901f606f4e1" />
-
 #### Relational Database Model
 
 > **TODO:** Insert the RDS diagram created using Draw.io, GenMyModel, or another database modeling tool.
 
 ![EAFinder Data Model](./images/data-model.png)
+<img width="417" height="73" alt="image" src="https://github.com/user-attachments/assets/9dfcec4b-3d3a-403c-9ab3-42466785610b" />
 
 ---
 
