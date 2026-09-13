@@ -107,6 +107,8 @@ This separation keeps the two stores in their respective responsibilities: Chrom
  
 #### Vector Store Diagram
  
+<img width="2680" height="860" alt="image" src="https://github.com/user-attachments/assets/b7094480-fa7e-452b-ab6c-f2ceb45326bf" />
+
 
 
 # 2. Mockups
