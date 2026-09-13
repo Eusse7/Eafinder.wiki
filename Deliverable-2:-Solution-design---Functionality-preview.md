@@ -70,7 +70,7 @@ EAFIT Knowledge Base
 <img width="1170" height="1016" alt="Components" src="https://github.com/user-attachments/assets/e0f64f19-9f19-483b-aba6-41bed4a91b48" />
 
 ---
-### 1.3 Data Model
+### 1.3.1 Data Model
  
 The relational data model defines the information that must be stored and managed by EAFinder.
  
@@ -97,7 +97,7 @@ The model supports the management of regulation versions, their articles and con
 
 <img width="833" height="1092" alt="datamodel" src="https://github.com/user-attachments/assets/2ec7cb3b-5c5a-48a7-a5b1-828075ee106b" />
 
-#### Embedding Reference
+#### 1.3.2 Embedding Reference
  
 Although the relational model stores the full text of every article and fragment, the semantic search used to retrieve relevant content during a conversation is performed by an external vector store (Chroma), not by MySQL.
  
@@ -109,6 +109,7 @@ This separation keeps the two stores in their respective responsibilities: Chrom
  
 <img width="2680" height="860" alt="image" src="https://github.com/user-attachments/assets/b7094480-fa7e-452b-ab6c-f2ceb45326bf" />
 
+---
 
 
 # 2. Mockups
