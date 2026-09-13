@@ -41,37 +41,33 @@ The system is divided into several components responsible for handling the user 
 #### Component Dependencies
 
 ```text
-User
-  |
-  v
-Web Interface
-  |
-  v
-Chatbot Engine
-  |
-  +--------------------+
-  |                    |
-  v                    v
-Query Processing    Information Retrieval
-                       |
-                       v
-                  Knowledge Base
-                       |
-                       v
-                    LLM Service
-                       |
-                       v
-                Response Manager
-                       |
-                       v
-                 Web Interface
+  User
+   │
+   ▼
+Angular Web Application
+   │
+   ▼
+Django REST API
+   ├──────────────► Authentication / User Management
+   │                         │
+   │                         ▼
+   │                      Database
+   │
+   ▼
+Chatbot Service
+   │
+   ▼
+AI Engine
+   │
+   ▼
+EAFIT Knowledge Base
 ```
 
 #### Component Diagram
 
 > **TODO:** Insert the UML Component Diagram here.
 
-![EAFinder Component Diagram](./images/component-diagram.png)
+<img width="1170" height="1016" alt="Components" src="https://github.com/user-attachments/assets/e0f64f19-9f19-483b-aba6-41bed4a91b48" />
 
 ---
 
@@ -84,6 +80,8 @@ The model supports the management of institutional documents, their content, con
 #### Entities
 
 | Entity | Description |
+
+
 |---|---|
 | **Document** | Represents an official institutional document used as a source of information. |
 | **Chunk** | Represents a segment of a document used during information retrieval. |
