@@ -87,7 +87,7 @@ The model supports the management of institutional documents, their content, con
 |---|---|
 | **Document** | Represents an official institutional document used as a source of information. |
 | **Chunk** | Represents a segment of a document used during information retrieval. |
-| **Conversation** | Represents a conversation session between a user and EAFinder. |
+| **Chat** | Represents a conversation session between a user and EAFinder. |
 | **Message** | Represents an individual message exchanged during a conversation. |
 | **Source** | Represents the institutional document or document segment used to support a response. |
 
