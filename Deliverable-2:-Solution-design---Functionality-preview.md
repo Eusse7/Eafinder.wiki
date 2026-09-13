@@ -97,6 +97,17 @@ The model supports the management of regulation versions, their articles and con
 
 <img width="833" height="1092" alt="datamodel" src="https://github.com/user-attachments/assets/2ec7cb3b-5c5a-48a7-a5b1-828075ee106b" />
 
+#### Embedding Reference
+ 
+Although the relational model stores the full text of every article and fragment, the semantic search used to retrieve relevant content during a conversation is performed by an external vector store (Chroma), not by MySQL.
+ 
+The link between the two stores is the `vector_ref` field on the **Fragment** entity. When a fragment is ingested, its text is sent to the embedding model, the resulting vector is stored in a Chroma collection, and the identifier Chroma assigns is saved back into `Fragment.vector_ref`. When a user asks a question, Chroma returns the IDs of the most semantically similar fragments, and those IDs are used to look up the citable text, article number, and regulation version in MySQL.
+ 
+This separation keeps the two stores in their respective responsibilities: Chroma resolves *"what is semantically similar to this question?"*, while MySQL resolves *"what does that content say, from which version, and how is it traced for audit?"*.
+ 
+#### Vector Store Diagram
+ 
+<img width="1402" height="452" alt="diagramavectorstore" src="https://github.com/user-attachments/assets/b0964d19-0ee8-4506-a178-cb2757831088" />
 ---
 
 # 2. Mockups
