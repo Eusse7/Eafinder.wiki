@@ -312,9 +312,14 @@ The video follows the required structure:
 
 # 5. Project Management
 
+During this Sprint, the EAFinder team focused on defining and preparing the main functionality required for an AI-powered chatbot specialized in EAFIT academic regulations.
+
+The sprint included user stories related to natural-language queries, knowledge-base management, centralized access, natural-language processing, and academic regulation procedures.
+
+
 ## 5.1 Weekly Meetings
 
-The team conducts weekly meetings to monitor project progress and identify obstacles.
+The team conducts weekly meetings with the project management team to monitor progress, distribute responsibilities, review user stories, and identify possible obstacles.
 
 Each member reports:
 
@@ -322,14 +327,26 @@ Each member reports:
 - What will I do this week?
 - What obstacles or difficulties am I facing?
 
-| Team Member | Last Week | This Week | Obstacles |
+The following responsibilities were distributed among the six team members according to the activities required for the delivery.
+
+| Team Member | What did I do last week? | What will I do this week? | Obstacles |
 |---|---|---|---|
-| Andres Eusee Chavarria | TODO | TODO | TODO |
-| Jhon Pulgarin Restrepo | TODO | TODO | TODO |
-| Juan Esteban Jimenez Cardona | TODO | TODO | TODO |
-| Juan José Garcia Urrego | TODO | TODO | TODO |
-| Yesid Hurtado Montoya | TODO | TODO | TODO |
-| Sebastian Villegas Calle | TODO | TODO | TODO |
+| **Andres Eusee Chavarria** | Organized the sprint activities and reviewed the project progress. | Coordinate the remaining tasks, review the delivery checklist, and follow up on the GitHub Project board. | Coordinating the availability of all team members. |
+| **Jhon Pulgarin Restrepo** | Worked on the initial EAFinder architecture and technical documentation. | Complete the deployment and component diagrams and review the technologies used in the solution. | Defining the final technologies and deployment environment. |
+| **Juan Esteban Jimenez Cardona** | Reviewed the requirements and user stories selected for the sprint. | Define acceptance criteria and update the status and priority of the selected user stories. | Ensuring that each requirement is clear, feasible, and verifiable. |
+| **Juan José Garcia Urrego** | Reviewed the information structure required by the chatbot knowledge base. | Prepare the relational data model and define the relationships between documents, chunks, conversations, messages, and sources. | Determining which data must be persistent in the first version. |
+| **Yesid Hurtado Montoya** | Reviewed the expected user interaction with the chatbot. | Prepare the main chat interface, conversation flow, and no-information/error mockups. | Maintaining a simple interface while covering the required functionality. |
+| **Sebastian Villegas Calle** | Reviewed the repository and documentation requirements. | Organize the README, `requirements.txt`, installation instructions, and evidence for the delivery video. | Confirming the actual commands and dependencies required to run the project. |
+
+
+### Proof of the meetings
+
+
+<img width="1277" height="669" alt="image" src="https://github.com/user-attachments/assets/5ab65fa2-d1a3-4317-b03f-10ff3511f4fd" />
+<img width="1365" height="693" alt="image" src="https://github.com/user-attachments/assets/c3fb23c6-99ab-4ff7-8f8e-a4e4157feedb" />
+<img width="925" height="522" alt="image" src="https://github.com/user-attachments/assets/17efc43e-dd73-4ebc-9be6-cb0a3bad51a4" />
+<img width="1358" height="700" alt="image" src="https://github.com/user-attachments/assets/a6e29095-0cd8-421d-8487-dc5df42beb31" />
+
 
 ---
 
@@ -360,26 +377,30 @@ Each member reports:
 
 ## 5.3 Class Assignments
 
-The class assignments completed during the sprint are documented and linked below.
+The class assignments completed during the sprint are documented below.
 
 | Assignment | Description | Status |
 |---|---|---|
-| TODO | TODO | TODO |
-| TODO | TODO | TODO |
+| Project definition | Definition of the EAFinder project, problem, opportunity, and proposed solution. | Completed |
+| Software Requirements Specification | Definition and prioritization of the main functional and non-functional requirements. | Completed |
+| Architecture definition | Initial definition of the EAFinder architecture and main system components. | Completed |
+| Sprint planning | Selection and organization of the user stories for Sprint 1. | Completed |
+| Delivery 2 Review (Videos) | Review of the sent videos | Completed |
+| Workshop 2 | Bootstrap usage and BD | Completed | 
 
 ---
 
 ## 5.4 Requirements Status
 
-The following table tracks the status of the requirements addressed during the sprint.
+The following table tracks the user stories planned for Sprint 1.
 
-| ID | Requirement | Priority | Sprint | Responsible | Status |
+| ID | User Story | Priority | Sprint | Responsible | Status |
 |---|---|---|---|---|---|
-| FR01 | TODO | Must | Sprint 2 | TODO | TODO |
-| FR02 | TODO | Must | Sprint 2 | TODO | TODO |
-| FR03 | TODO | Should | Sprint 2 | TODO | TODO |
-| FR04 | TODO | Should | Sprint 2 | TODO | TODO |
-| FR05 | TODO | Could | Sprint 2 | TODO | TODO |
+| US01 | As a student, I want to ask questions about EAFIT regulations using natural language so that I can obtain understandable answers. | Should | Sprint 1 | Juan Esteban Jimenez Cardona | In Progress |
+| US02 | As a system administrator, I want to train and update the knowledge base so that the chatbot can use current institutional information. | Must | Sprint 1 | Juan José Garcia Urrego | In Progress |
+| US03 | As a student, I want to access EAFinder through a centralized interface so that I can find institutional information in one place. | Should | Sprint 1 | Yesid Hurtado Montoya | In Progress |
+| US04 | As a student, I want to consult the academic regulation procedure so that I can understand the required steps and conditions. | Should | Sprint 1 | Juan Esteban Jimenez Cardona | To Do |
+| US08 | As a student, I want the system to process natural-language questions so that I can communicate with the chatbot naturally. | Must | Sprint 1 | Jhon Pulgarin Restrepo | In Progress |
 
 ### Status Legend
 
