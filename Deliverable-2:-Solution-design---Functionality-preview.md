@@ -92,9 +92,9 @@ The model supports the management of institutional documents, their content, con
 #### Relational Database Model
 
 > **TODO:** Insert the RDS diagram created using Draw.io, GenMyModel, or another database modeling tool.
+<img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/ee541985-6d64-4d26-aa61-5a93b2be97a4" />
 
 ![EAFinder Data Model](./images/data-model.png)
-<img width="417" height="73" alt="image" src="https://github.com/user-attachments/assets/9dfcec4b-3d3a-403c-9ab3-42466785610b" />
 
 ---
 
