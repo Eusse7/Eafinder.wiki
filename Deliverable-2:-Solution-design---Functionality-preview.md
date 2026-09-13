@@ -13,7 +13,9 @@ The system does not require user authentication. Users can access the chatbot di
 
 #### Deployment Diagram
 
-<img width="2102" height="2104" alt="eafinder-deployment-cloud_1" src="https://github.com/user-attachments/assets/2d9da45a-9652-4df2-9d56-38e1a1733cd3" />
+> **TODO:** Insert the UML Deployment Diagram here.
+
+![EAFinder Deployment Diagram](./images/deployment-diagram.png)
 
 ---
 
@@ -68,31 +70,32 @@ EAFIT Knowledge Base
 <img width="1170" height="1016" alt="Components" src="https://github.com/user-attachments/assets/e0f64f19-9f19-483b-aba6-41bed4a91b48" />
 
 ---
-
 ### 1.3 Data Model
-
+ 
 The relational data model defines the information that must be stored and managed by EAFinder.
-
-The model supports the management of institutional documents, their content, conversations, messages, and the sources used to generate chatbot responses.
-
+ 
+The model supports the management of regulation versions, their articles and content fragments, the anonymous query history, the sources cited in each answer, user feedback, content gaps, referral links to institutional channels, and system configuration.
+ 
 #### Entities
-
+ 
 | Entity | Description |
-
-
 |---|---|
-| **Document** | Represents an official institutional document used as a source of information. |
-| **Chunk** | Represents a segment of a document used during information retrieval. |
-| **Chat** | Represents a conversation session between a user and EAFinder. |
-| **Message** | Represents an individual message exchanged during a conversation. |
-| **Source** | Represents the institutional document or document segment used to support a response. |
-
+| **RegulationVersion** | Represents a version of the academic regulation document, including its status (in force or retired). |
+| **Article** | Represents an article within a regulation version, used as the citable source of a response. |
+| **Fragment** | Represents a segment of an article, used during semantic information retrieval. |
+| **QueryEvent** | Represents an anonymous question-and-answer interaction between a user and EAFinder. |
+| **QueryArticle** | Represents the association between a query and the article(s) cited in its answer. |
+| **Feedback** | Represents the optional rating and comment a user leaves on an answer. |
+| **KnowledgeGap** | Represents a question the assistant could not answer, used to identify content gaps. |
+| **ReferralLink** | Represents an official institutional link offered when a topic falls outside the regulation. |
+| **QueryReferral** | Represents the association between a query and the referral link(s) shown in its answer. |
+| **StarterPrompt** | Represents a suggested question displayed on the chat interface. |
+| **SystemConfiguration** | Represents an environment-specific configuration value (thresholds, credentials, messages, etc.). |
+| **ModerationLog** | Represents an input or output moderation check performed on a query. |
+ 
 #### Relational Database Model
 
-> **TODO:** Insert the RDS diagram created using Draw.io, GenMyModel, or another database modeling tool.
-<img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/ee541985-6d64-4d26-aa61-5a93b2be97a4" />
-
-![EAFinder Data Model](./images/data-model.png)
+<img width="833" height="1092" alt="datamodel" src="https://github.com/user-attachments/assets/2ec7cb3b-5c5a-48a7-a5b1-828075ee106b" />
 
 ---
 
