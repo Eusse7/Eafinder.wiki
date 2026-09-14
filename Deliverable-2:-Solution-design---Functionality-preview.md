@@ -13,9 +13,7 @@ The system does not require user authentication. Users can access the chatbot di
 
 #### Deployment Diagram
 
-> **TODO:** Insert the UML Deployment Diagram here.
-
-![EAFinder Deployment Diagram](./images/deployment-diagram.png)
+<img width="2102" height="2104" alt="eafinder-deployment-cloud_1" src="https://github.com/user-attachments/assets/ee54822c-3e1b-4619-8a65-c0c53236391a" />
 
 ---
 
