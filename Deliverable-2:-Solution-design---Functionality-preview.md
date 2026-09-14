@@ -63,8 +63,6 @@ EAFIT Knowledge Base
 
 #### Component Diagram
 
-> **TODO:** Insert the UML Component Diagram here.
-
 <img width="1170" height="1016" alt="Components" src="https://github.com/user-attachments/assets/e0f64f19-9f19-483b-aba6-41bed4a91b48" />
 
 ---
@@ -133,6 +131,10 @@ The main interface allows users to enter questions in natural language and recei
 - Source/reference information when applicable
 
 <img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/c627f9a4-c2b2-49a5-ae11-43a117b08ca0" />
+
+
+- Also, we have the DB Knowledge
+
 <img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/ee541985-6d64-4d26-aa61-5a93b2be97a4" />
 
 ---
@@ -157,7 +159,7 @@ EAFinder:
 "According to the same regulation, ..."
 ```
 
-![Conversation Flow](./images/conversation-flow.png)
+<img width="1037" height="474" alt="image" src="https://github.com/user-attachments/assets/0b079e9d-6a6c-461e-9259-5432a56409a6" />
 
 ---
 
@@ -178,7 +180,6 @@ EAFinder:
 in the available institutional sources."
 ```
 
-![Error Response](./images/error-response.png)
 
 ---
 
@@ -188,106 +189,17 @@ in the available institutional sources."
 
 The source code and project documentation are maintained in the team's GitHub repository.
 
-**Repository:** TODO
+**Repository:** 
 
 The repository contains the source code, documentation, configuration files, and resources required to run the EAFinder project.
 
----
 
-## 3.2 Project Structure
+https://github.com/Eusse7/Eafinder
 
-The project follows a modular structure separating the main application components.
+**Backlog with the sprint's UH:**
 
-```text
-EAFinder/
-│
-├── frontend/
-│   └── ...
-│
-├── backend/
-│   └── ...
-│
-├── knowledge_base/
-│   └── ...
-│
-├── docs/
-│   └── ...
-│
-├── tests/
-│   └── ...
-│
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
+https://github.com/users/Eusse7/projects/3
 
-> **TODO:** Update this structure according to the actual repository.
-
----
-
-## 3.3 Requirements.txt
-
-The `requirements.txt` file contains the libraries and dependencies required to execute the project.
-
-```text
-TODO
-```
-
-> **TODO:** Replace this section with the actual contents of `requirements.txt`.
-
----
-
-## 3.4 Installation & Execution
-
-### Prerequisites
-
-Before running EAFinder, the following software must be installed:
-
-- TODO
-- TODO
-- TODO
-
-### Installation
-
-Clone the repository:
-
-```bash
-git clone TODO
-```
-
-Navigate to the project directory:
-
-```bash
-cd EAFinder
-```
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-### Configuration
-
-Configure the required environment variables:
-
-```text
-TODO
-```
-
-### Execution
-
-Run the application using:
-
-```bash
-TODO
-```
-
-After starting the application, access the system through:
-
-```text
-TODO
-```
 
 ---
 
