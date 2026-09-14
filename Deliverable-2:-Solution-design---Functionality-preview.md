@@ -321,11 +321,11 @@ The following table tracks the user stories planned for Sprint 1.
 
 | ID | User Story | Priority | Sprint | Responsible | Status |
 |---|---|---|---|---|---|
-| US01 | As a student, I want to ask questions about EAFIT regulations using natural language so that I can obtain understandable answers. | Should | Sprint 1 | Juan Esteban Jimenez Cardona | In Progress |
-| US02 | As a system administrator, I want to train and update the knowledge base so that the chatbot can use current institutional information. | Must | Sprint 1 | Juan José Garcia Urrego | In Progress |
-| US03 | As a student, I want to access EAFinder through a centralized interface so that I can find institutional information in one place. | Should | Sprint 1 | Yesid Hurtado Montoya | In Progress |
-| US04 | As a student, I want to consult the academic regulation procedure so that I can understand the required steps and conditions. | Should | Sprint 1 | Juan Esteban Jimenez Cardona | To Do |
-| US08 | As a student, I want the system to process natural-language questions so that I can communicate with the chatbot naturally. | Must | Sprint 1 | Jhon Pulgarin Restrepo | In Progress |
+| US01 | As a student, I want to ask questions about EAFIT regulations using natural language so that I can obtain understandable answers. | Should | Sprint 1 | Juan Esteban Jimenez Cardona | Completed |
+| US02 | As a system administrator, I want to train and update the knowledge base so that the chatbot can use current institutional information. | Must | Sprint 1 | Juan José Garcia Urrego | Completed |
+| US03 | As a student, I want to access EAFinder through a centralized interface so that I can find institutional information in one place. | Should | Sprint 1 | Yesid Hurtado Montoya | Completed |
+| US04 | As a student, I want to consult the academic regulation procedure so that I can understand the required steps and conditions. | Should | Sprint 1 | Juan Esteban Jimenez Cardona | Completed |
+| US08 | As a student, I want the system to process natural-language questions so that I can communicate with the chatbot naturally. | Must | Sprint 1 | Jhon Pulgarin Restrepo | Completed |
 
 ### Status Legend
 
