@@ -209,7 +209,6 @@ https://github.com/users/Eusse7/projects/3
 
 The project video presents the EAFinder solution, the requirements addressed during the sprint, and evidence demonstrating compliance with the planned functionality.
 
-**Video:** TODO — YouTube/Vimeo link
 
 ### Video Structure
 
