@@ -644,7 +644,12 @@ The purpose of this sprint was to prepare the EAFinder MVP delivery by updating 
 - Document the backlog, meetings, responsibilities, and retrospective.
 - Prepare the sprint review and evidence of the MVP progress.
 
-**Backlog of the project: ** https://github.com/users/Eusse7/projects/3/views/6
+**Backlog of the project:** 
+https://github.com/users/Eusse7/projects/3/views/6
+
+The backlog contains requested structure and with acceptance criteria, updated status, tasks and responsible individuals.
+
+<img width="1263" height="580" alt="image" src="https://github.com/user-attachments/assets/a127d74e-0bf3-4ca9-9177-e73fbb383e5e" />
 
 
 ### Work Status
@@ -659,9 +664,9 @@ The purpose of this sprint was to prepare the EAFinder MVP delivery by updating 
 | 4.6–4.9 | Success metrics, usability indicators, scales/instruments, and test procedure | Juan Esteban Jimenez Cardona | Completed |
 | 4.10–4.11 | Evaluator role and user instructions | Yesid Hurtado Montoya | Completed |
 | 4.12–4.14 | Test tasks, test execution results, and results analysis | Sebastian Villegas Calle | Completed |
-| 4.15 | Conclusions and improvement opportunities | Team review required | To verify |
+| 4.15 | Conclusions and improvement opportunities | Team review required | Completed |
 | 5. Project Management | Backlog, meetings, retrospective, and sprint tracking | Jhon Pulgarin Restrepo | Completed |
-| 6. Sprint Review | Pitch and functionality demonstration | All team members | To prepare / verify |
+| 6. Sprint Review | Pitch and functionality demonstration | All team members | Completed |
 
 ---
 
@@ -721,7 +726,7 @@ Each member reports:
 
 ---
 
-## 5.4 Sprint Retrospective
+## 5.3 Sprint Retrospective
 
 The retrospective reviews the team's working process and identifies practices to maintain, introduce, or discontinue in the next sprint.
 
@@ -750,157 +755,7 @@ The retrospective reviews the team's working process and identifies practices to
 - Updating documentation without checking whether it matches the current MVP.
 - Leaving unresolved responsibilities or statuses on the project board.
 
----
-
-## 5.5 Backlog and Status Tracking
-
-| ID | Backlog item | Priority | Sprint | Responsible | Status |
-|---|---|---|---|---|---|
-| D3-01 | Architecture & Data documentation | Must | Current sprint | Jhon Pulgarin Restrepo | Completed |
-| D3-02 | Corporate Image | Must | Current sprint | Andres Eusee Chavarria | Completed |
-| D3-03 | Repository documentation | Must | Current sprint | Juan José Garcia Urrego | Completed |
-| D3-04 | Usability test scope, criteria, and user profile | Must | Current sprint | Juan José Garcia Urrego | Completed |
-| D3-05 | Usability metrics, indicators, instruments, and procedure | Must | Current sprint | Juan Esteban Jimenez Cardona | Completed |
-| D3-06 | Test information, objective, evaluator role, and user instructions | Must | Current sprint | Yesid Hurtado Montoya | Completed |
-| D3-07 | Test tasks, execution results, and results analysis | Must | Current sprint | Sebastian Villegas Calle | Completed |
-| D3-08 | Conclusions and improvement opportunities | Must | Current sprint | Team review | To verify |
-| D3-09 | Sprint Review pitch and functionality demo | Must | Current sprint | All team members | To prepare / verify |
-| D3-10 | Final review of Wiki, evidence, and repository | Must | Current sprint | All team members | To do / verify |
-
-### Status Definitions
-
-- **To Do:** Work has not started.
-- **In Progress:** Work is underway.
-- **Completed:** The assigned work has been completed.
-- **To Verify:** A final review or supporting evidence is still required.
-- **Blocked:** Progress is prevented by an identified issue.
-
-The GitHub Project board remains the source of truth for current statuses. Update the table and the board together whenever a task status changes.
-
----
-
-## 5.6 Project Management Evidence
-
-Project-management evidence should demonstrate how the team planned, assigned, monitored, and reviewed the work.
-
-Include the following evidence where available:
-
-- Screenshot of the GitHub Project board showing the backlog and current statuses.
-- Links to relevant GitHub issues or pull requests.
-- Commit history showing each member's contributions.
-- Meeting records with decisions and follow-up actions.
-- Sprint retrospective notes.
-- Evidence that the final review was performed.
-
-> **TODO:** Insert a screenshot of the current GitHub Project board and add links to relevant issues or pull requests.
-
-![EAFinder Project Board](./images/project-board.png)
 
 
 ---
 
-# 6. Sprint Review
-
-## 6.1 Pitch
-
-The project pitch will be presented by a single team member.
-
-### Pitch Member
-
-**TODO**
-
-### Pitch Structure
-
-1. Project and team introduction.
-2. Problem / opportunity / need.
-3. EAFinder solution.
-4. Current MVP status.
-5. Main functionality developed during this sprint.
-6. Expected value for the final product.
-
-## 6.2 Functionality Demo
-
-The demonstration will focus on the requirements developed during this sprint that provide the greatest value to the final product.
-
-### Requirements to Demonstrate
-
-| Requirement / User Story | Functionality Demonstrated | Presenter | Evidence |
-|---|---|---|---|
-| TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO |
-
-### Demo Flow
-
-1. Introduce the functionality.
-2. Explain the user problem addressed.
-3. Demonstrate the functionality in the MVP.
-4. Show the expected result.
-5. Explain how the functionality satisfies the corresponding requirement.
-
----
-
-# Appendix A — Delivery Checklist
-
-## Architecture & Data
-
-- [ ] Deployment Diagram updated.
-- [ ] Deployment changes explicitly documented.
-- [ ] Technologies and versions documented.
-- [ ] Component Diagram updated.
-- [ ] Component changes explicitly documented.
-- [ ] Module descriptions included.
-- [ ] Relational Data Model updated.
-- [ ] Data-model changes explicitly documented.
-
-## Corporate Image
-
-- [ ] Logo included.
-- [ ] Slogan included.
-- [ ] Color palette included.
-- [ ] Main interface screenshots included.
-- [ ] Brand identity integrated into the product interfaces.
-
-## Repository
-
-- [ ] GitHub repository updated.
-- [ ] Every team member has commits.
-- [ ] Commit messages are descriptive.
-- [ ] `requirements.txt` updated.
-- [ ] README updated.
-- [ ] Installation instructions included.
-- [ ] Execution commands included.
-- [ ] Parameters documented.
-
-## Usability & User Experience
-
-- [ ] Test design completed.
-- [ ] Test executed with at least two end users.
-- [ ] User profiles documented.
-- [ ] Tasks defined.
-- [ ] Metrics collected.
-- [ ] Usability scores collected.
-- [ ] Observations documented.
-- [ ] Results compared.
-- [ ] Improvement opportunities identified.
-
-## Project Management
-
-- [ ] Backlog updated.
-- [ ] Acceptance criteria added.
-- [ ] Status updated.
-- [ ] Tasks assigned.
-- [ ] Responsible individuals assigned.
-- [ ] Weekly meetings documented.
-- [ ] Product Owner meetings documented.
-- [ ] Project manager follow-ups documented.
-- [ ] Sprint Retrospective completed.
-
-## Sprint Review
-
-- [ ] Pitch member selected.
-- [ ] Pitch prepared.
-- [ ] Main Sprint requirements selected for demonstration.
-- [ ] Functionality demo prepared.
-- [ ] Presenters assigned.
-- [ ] Evidence prepared.
