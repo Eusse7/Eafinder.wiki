@@ -159,15 +159,10 @@ The EAFinder brand identity defines the visual elements used to represent the pr
 
 <img width="837" height="449" alt="Image" src="https://github.com/user-attachments/assets/f03567e0-6d6a-46ab-92bf-38a87bd67228" />
 
-### Isotype
-
-<img width="303" height="398" alt="image" src="https://github.com/user-attachments/assets/55649d35-f2eb-4826-80ad-b74e44cb9a00" />
-
-
 ### Slogan
 > **"Tu guía sobre el Reglamento Académico de la Universidad EAFIT."**  
 > *("Your guide to the Academic Regulations of Universidad EAFIT.")*
-
+> TODO
 ## Color Palette
 | *Color* | *Hex Code* | *Usage* |
 | :--- | :--- | :--- |
@@ -441,32 +436,33 @@ The test is considered passed when these results meet the targets defined in sec
 
 | Metric | Measurement | Target |
 |---|---|---|
-| Task completion rate | Percentage of successfully completed tasks | TODO |
-| Time on task | Time required to complete each task | TODO |
-| Error rate | Number or percentage of errors | TODO |
-| User satisfaction | Likert scale / SUS | TODO |
+| Task completion rate | Percentage of tasks in which the participant obtains an answer **and** identifies the article cited as its source, without help from the evaluator | ≥ 80% of tasks completed without assistance |
+| Time on task | Time from the moment the task is read until the participant states the answer and its source | ≤ 2 minutes per task on average |
+| Error rate | Unsuccessful attempts, questions rephrased because of the interface, and wrongly identified sources | ≤ 1 error per task on average |
+| Answer precision | Percentage of answers that cite the correct article for the question (natural-language interpretation and source citation, US08/US09) | ≥ 80% of answers cite the correct article |
+| User satisfaction | 1–5 Likert scale applied in the post-test questionnaire (section 4.8) | Average score ≥ 4 out of 5 |
 
 ## 4.7 Usability Indicators
 
 ### Learnability
 
-TODO
+Whether a first-time user can ask a question about the Academic Regulations and locate the cited article without prior explanation. It is observed on the first task: if the participant writes a natural-language question in the query field and recognizes the source chips under the answer on the first attempt, learnability is high.
 
 ### Efficiency
 
-TODO
+How quickly and with how few steps the participant reaches an answer and its source. It is measured through the *time on task* and the number of reformulations needed before obtaining a valid answer (related to the "average time" and "resolution rate" indicators defined by the team).
 
 ### Error Prevention and Recovery
 
-TODO
+Whether the interface prevents mistakes and lets the user recover from them: rephrasing an unclear question, correcting a mistyped query, and understanding the limitation message when a question falls outside the Regulations. It is recorded as the number of errors per task and whether the participant recovers without the evaluator's help.
 
 ### Memorability
 
-TODO
+Whether the participant can repeat the query-and-citation flow in later tasks without needing the process explained again. It is observed by comparing the first task with subsequent tasks: if time on task and errors decrease, memorability is adequate.
 
 ### User Satisfaction
 
-TODO
+How clear, useful, and trustworthy the experience feels, including confidence that the cited article actually supports the answer (natural-language interpretation precision). It is captured with the 1–5 Likert scale and the dichotomous question of section 4.8, complemented by the participant's think-aloud comments.
 
 ## 4.8 Scales and Instruments
 
@@ -484,18 +480,22 @@ A 1–5 Likert scale will be used to measure user satisfaction.
 
 ### Additional Instrument
 
-- TODO: SUS / custom questionnaire / observation checklist.
+- **Dichotomous question (Yes/No).** After each task, the participant answers a Yes/No question to record, in binary form, whether the answer was obtained and whether the cited source was identified correctly (for example: *"Did you find the answer to the question?"* and *"Could you identify the article the answer came from?"*). This feeds the task completion rate and answer precision metrics in section 4.6.
+- **Observation checklist.** The evaluator fills a per-task checklist during the session recording completion, time on task, errors, and think-aloud comments, as the qualitative support for the results in sections 4.13–4.14.
 
 ## 4.9 Test Procedure Description
 
-1. Introduction and briefing to the user.
-2. Explanation of the test tasks.
-3. Execution of the tasks by the user.
-4. Observation and collection of usability data.
-5. Recording of completion times and errors.
-6. Post-test questionnaire or interview.
-7. Consolidation of the results.
-8. Analysis of findings and improvement opportunities.
+The session is remote (video call with screen sharing and remote control). The evaluator runs the MVP locally and the participant drives it remotely.
+
+1. **Environment setup (before the session).** The evaluator starts the project following the repository README: backend (`python manage.py runserver`), ingestion of the Academic Regulations (`ingest_document`) and frontend (`npm start`), and confirms the AI provider with `python manage.py check_ai`. A new conversation is opened so no previous questions are visible.
+2. **Introduction and briefing to the user.** The evaluator explains that the product is being evaluated, not the participant, that there are no right or wrong answers, and that the participant may stop at any time.
+3. **Explanation of the test tasks.** The evaluator reads the predefined tasks (section 4.12): asking a question about the Regulations in natural language and identifying the article cited as the source.
+4. **Execution of the tasks by the user.** The participant performs the tasks in order, thinking aloud, without the evaluator indicating how to complete them.
+5. **Observation and collection of usability data.** The evaluator fills the observation checklist, noting task completion, difficulties and think-aloud comments.
+6. **Recording of completion times and errors.** For each task the evaluator records the time on task, the number of errors and whether the cited source was correctly identified.
+7. **Post-test questionnaire or interview.** The participant answers the 1–5 Likert scale and the Yes/No questions (section 4.8), followed by a short satisfaction and improvement interview.
+8. **Consolidation of the results.** The evaluator compiles the per-participant results into the results matrix (sections 4.13–4.14).
+9. **Analysis of findings and improvement opportunities.** The team analyzes the consolidated data against the success metrics (section 4.6) and identifies improvement opportunities.
 
 ## 4.10 Evaluator Role
 
@@ -649,12 +649,7 @@ The purpose of this sprint was to prepare the EAFinder MVP delivery by updating 
 - Document the backlog, meetings, responsibilities, and retrospective.
 - Prepare the sprint review and evidence of the MVP progress.
 
-**Backlog of the project:** 
-https://github.com/users/Eusse7/projects/3/views/6
-
-The backlog contains requested structure and with acceptance criteria, updated status, tasks and responsible individuals.
-
-<img width="1263" height="580" alt="image" src="https://github.com/user-attachments/assets/a127d74e-0bf3-4ca9-9177-e73fbb383e5e" />
+**Backlog of the project: ** https://github.com/users/Eusse7/projects/3/views/6
 
 
 ### Work Status
@@ -669,9 +664,9 @@ The backlog contains requested structure and with acceptance criteria, updated s
 | 4.6–4.9 | Success metrics, usability indicators, scales/instruments, and test procedure | Juan Esteban Jimenez Cardona | Completed |
 | 4.10–4.11 | Evaluator role and user instructions | Yesid Hurtado Montoya | Completed |
 | 4.12–4.14 | Test tasks, test execution results, and results analysis | Sebastian Villegas Calle | Completed |
-| 4.15 | Conclusions and improvement opportunities | Team review required | Completed |
+| 4.15 | Conclusions and improvement opportunities | Team review required | To verify |
 | 5. Project Management | Backlog, meetings, retrospective, and sprint tracking | Jhon Pulgarin Restrepo | Completed |
-| 6. Sprint Review | Pitch and functionality demonstration | All team members | Completed |
+| 6. Sprint Review | Pitch and functionality demonstration | All team members | To prepare / verify |
 
 ---
 
@@ -729,14 +724,9 @@ Each member reports:
 <img width="813" height="510" alt="image" src="https://github.com/user-attachments/assets/7d9ab592-de43-454a-b2c4-50bb43e6aeef" />
 
 
-### Se puede observar más detalle de las reuniones en la documentación del equipo de PM:
-
-https://github.com/Eusse7/Eafinder/wiki/PM-Project-Documentation
-
-
 ---
 
-## 5.3 Sprint Retrospective
+## 5.4 Sprint Retrospective
 
 The retrospective reviews the team's working process and identifies practices to maintain, introduce, or discontinue in the next sprint.
 
@@ -765,7 +755,157 @@ The retrospective reviews the team's working process and identifies practices to
 - Updating documentation without checking whether it matches the current MVP.
 - Leaving unresolved responsibilities or statuses on the project board.
 
+---
+
+## 5.5 Backlog and Status Tracking
+
+| ID | Backlog item | Priority | Sprint | Responsible | Status |
+|---|---|---|---|---|---|
+| D3-01 | Architecture & Data documentation | Must | Current sprint | Jhon Pulgarin Restrepo | Completed |
+| D3-02 | Corporate Image | Must | Current sprint | Andres Eusee Chavarria | Completed |
+| D3-03 | Repository documentation | Must | Current sprint | Juan José Garcia Urrego | Completed |
+| D3-04 | Usability test scope, criteria, and user profile | Must | Current sprint | Juan José Garcia Urrego | Completed |
+| D3-05 | Usability metrics, indicators, instruments, and procedure | Must | Current sprint | Juan Esteban Jimenez Cardona | Completed |
+| D3-06 | Test information, objective, evaluator role, and user instructions | Must | Current sprint | Yesid Hurtado Montoya | Completed |
+| D3-07 | Test tasks, execution results, and results analysis | Must | Current sprint | Sebastian Villegas Calle | Completed |
+| D3-08 | Conclusions and improvement opportunities | Must | Current sprint | Team review | To verify |
+| D3-09 | Sprint Review pitch and functionality demo | Must | Current sprint | All team members | To prepare / verify |
+| D3-10 | Final review of Wiki, evidence, and repository | Must | Current sprint | All team members | To do / verify |
+
+### Status Definitions
+
+- **To Do:** Work has not started.
+- **In Progress:** Work is underway.
+- **Completed:** The assigned work has been completed.
+- **To Verify:** A final review or supporting evidence is still required.
+- **Blocked:** Progress is prevented by an identified issue.
+
+The GitHub Project board remains the source of truth for current statuses. Update the table and the board together whenever a task status changes.
+
+---
+
+## 5.6 Project Management Evidence
+
+Project-management evidence should demonstrate how the team planned, assigned, monitored, and reviewed the work.
+
+Include the following evidence where available:
+
+- Screenshot of the GitHub Project board showing the backlog and current statuses.
+- Links to relevant GitHub issues or pull requests.
+- Commit history showing each member's contributions.
+- Meeting records with decisions and follow-up actions.
+- Sprint retrospective notes.
+- Evidence that the final review was performed.
+
+> **TODO:** Insert a screenshot of the current GitHub Project board and add links to relevant issues or pull requests.
+
+![EAFinder Project Board](./images/project-board.png)
 
 
 ---
 
+# 6. Sprint Review
+
+## 6.1 Pitch
+
+The project pitch will be presented by a single team member.
+
+### Pitch Member
+
+**TODO**
+
+### Pitch Structure
+
+1. Project and team introduction.
+2. Problem / opportunity / need.
+3. EAFinder solution.
+4. Current MVP status.
+5. Main functionality developed during this sprint.
+6. Expected value for the final product.
+
+## 6.2 Functionality Demo
+
+The demonstration will focus on the requirements developed during this sprint that provide the greatest value to the final product.
+
+### Requirements to Demonstrate
+
+| Requirement / User Story | Functionality Demonstrated | Presenter | Evidence |
+|---|---|---|---|
+| TODO | TODO | TODO | TODO |
+| TODO | TODO | TODO | TODO |
+| TODO | TODO | TODO | TODO |
+
+### Demo Flow
+
+1. Introduce the functionality.
+2. Explain the user problem addressed.
+3. Demonstrate the functionality in the MVP.
+4. Show the expected result.
+5. Explain how the functionality satisfies the corresponding requirement.
+
+---
+
+# Appendix A — Delivery Checklist
+
+## Architecture & Data
+
+- [ ] Deployment Diagram updated.
+- [ ] Deployment changes explicitly documented.
+- [ ] Technologies and versions documented.
+- [ ] Component Diagram updated.
+- [ ] Component changes explicitly documented.
+- [ ] Module descriptions included.
+- [ ] Relational Data Model updated.
+- [ ] Data-model changes explicitly documented.
+
+## Corporate Image
+
+- [ ] Logo included.
+- [ ] Slogan included.
+- [ ] Color palette included.
+- [ ] Main interface screenshots included.
+- [ ] Brand identity integrated into the product interfaces.
+
+## Repository
+
+- [ ] GitHub repository updated.
+- [ ] Every team member has commits.
+- [ ] Commit messages are descriptive.
+- [ ] `requirements.txt` updated.
+- [ ] README updated.
+- [ ] Installation instructions included.
+- [ ] Execution commands included.
+- [ ] Parameters documented.
+
+## Usability & User Experience
+
+- [ ] Test design completed.
+- [ ] Test executed with at least two end users.
+- [ ] User profiles documented.
+- [ ] Tasks defined.
+- [ ] Metrics collected.
+- [ ] Usability scores collected.
+- [ ] Observations documented.
+- [ ] Results compared.
+- [ ] Improvement opportunities identified.
+
+## Project Management
+
+- [ ] Backlog updated.
+- [ ] Acceptance criteria added.
+- [ ] Status updated.
+- [ ] Tasks assigned.
+- [ ] Responsible individuals assigned.
+- [ ] Weekly meetings documented.
+- [ ] Product Owner meetings documented.
+- [ ] Project manager follow-ups documented.
+- [ ] Sprint Retrospective completed.
+
+## Sprint Review
+
+- [ ] Pitch member selected.
+- [ ] Pitch prepared.
+- [ ] Main Sprint requirements selected for demonstration.
+- [ ] Functionality demo prepared.
+- [ ] Presenters assigned.
+- [ ] Evidence prepared.
