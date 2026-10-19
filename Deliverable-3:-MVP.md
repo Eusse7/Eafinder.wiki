@@ -163,23 +163,20 @@ The EAFinder brand identity defines the visual elements used to represent the pr
 
 > TODO
 
-### Color Palette
+| *Color* | *Hex Code* | *Usage* |
+| :--- | :--- | :--- |
+| **Primary (Institutional Dark Navy)** | `#0F172A` / `#1E293B` | Main headings (*"Hola, soy EAFinder"*), EAFIT brand badge text, and primary card titles. |
+| **Secondary (Soft Indigo / Periwinkle)** | `#EEF2FF` / `#3B82F6` | Icon containers inside starter prompt cards, interactive hover states, and institutional aesthetics. |
+| **Accent (Status Green & Semantic Alerts)** | `#22C55E` / `#F59E0B` | Online status indicator dot on the brand badge (`#22C55E`), semantic category icons, and system warning banners (`#FEF3C7` background with `#92400E` text). |
+| **Background (Soft Cool Lavender & White)** | `#F0F4FF` / `#FFFFFF` | Main application canvas (`#F0F4FF`) and elevated interactive cards, pills, and containers (`#FFFFFF`) with subtle borders (`#E2E8F0`). |
+| **Text (Slate Gray)** | `#475569` / `#64748B` | Subtitle text, starter prompt descriptions, section labels (*PORTALES INSTITUCIONALES*), and helper prompts. |
 
-| Color | Hex Code | Usage |
-|---|---|---|
-| Primary | `#TODO` | TODO |
-| Secondary | `#TODO` | TODO |
-| Accent | `#TODO` | TODO |
-| Background | `#TODO` | TODO |
-| Text | `#TODO` | TODO |
 
 ## 2.2 Brand Integration
 
 The following screenshots demonstrate the integration of the EAFinder brand identity into the main product interfaces.
 
 ### Main Chat Interface
-
-![Main Chat Interface](./images/main-chat-branded.png)
 
 ### Conversation Interface
 
