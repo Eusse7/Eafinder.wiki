@@ -179,7 +179,7 @@ The following screenshots demonstrate the integration of the EAFinder brand iden
 
 ### Main Chat Interface
 
-<img width="2552" height="1267" alt="Image" src="https://github.com/user-attachments/assets/f31158b7-d921-4287-8430-f5afc1c7b220" />
+<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/f31158b7-d921-4287-8430-f5afc1c7b220" />
 
 
 
