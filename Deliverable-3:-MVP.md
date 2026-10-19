@@ -691,7 +691,7 @@ The backlog contains requested structure and with acceptance criteria, updated s
 | **Juan José Garcia Urrego** | Section 3 and sections 4.3–4.5 | Complete the repository section and document the evaluation scope, input/output criteria, and user profile for the usability test. |
 | **Juan Esteban Jimenez Cardona** | Sections 4.6–4.9 | Define success metrics, usability indicators, scales and instruments, and the test procedure. |
 | **Yesid Hurtado Montoya** | Sections 4.1, 4.2, 4.10, and 4.11 | Document the test information and objective, define the evaluator's role, and prepare instructions for test participants. |
-| **Sebastian Villegas Calle** | Sections 4.12–4.15 | Define usability test tasks, record test execution results, and analyze findings and usability issues. |
+| **Sebastian Villegas Calle** | Sections 4.12–4.14 | Define usability test tasks, record test execution results, and analyze findings and usability issues. |
 
 ### Collaboration and Review
 
