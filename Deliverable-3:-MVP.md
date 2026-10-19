@@ -661,7 +661,6 @@ https://github.com/users/Eusse7/projects/3/views/6
 
 The backlog contains requested structure and with acceptance criteria, updated status, tasks and responsible individuals.
 
-<img width="1263" height="580" alt="image" src="https://github.com/user-attachments/assets/a127d74e-0bf3-4ca9-9177-e73fbb383e5e" />
 
 
 ### Work Status
