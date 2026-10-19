@@ -200,19 +200,6 @@ The following screenshots demonstrate the integration of the EAFinder brand iden
 
 The repository contains the source code (Angular frontend and Django backend), configuration templates, tests and run instructions for EAFinder. The MVP code is on the branch [`feat/Sprint01`](https://github.com/Eusse7/Eafinder/tree/feat/Sprint01).
 
-## 3.2 Team Contributions
-
-The table lists the contributions that can be verified in the EAFinder repository history.
-
-| Team Member | Main Contribution | Evidence / Commit |
-|---|---|---|
-| Andres Eusee Chavarria | Repository creation, initial README and project vision document | `main`: [79ee9c4](https://github.com/Eusse7/Eafinder/commit/79ee9c4), [1e6a7de](https://github.com/Eusse7/Eafinder/commit/1e6a7de), [66fefe3](https://github.com/Eusse7/Eafinder/commit/66fefe3) |
-| Jhon Pulgarin Restrepo | Pending | No EAFinder commits yet |
-| Juan Esteban Jimenez Cardona | Pending | No EAFinder commits yet |
-| Juan José Garcia Urrego | Sprint 1 integration: RAG chatbot with Django and Angular (US01, US02, US03, US04, US08) | `feat/Sprint01`: [7506904](https://github.com/Eusse7/Eafinder/commit/7506904) |
-| Yesid Hurtado Montoya | Pending | No EAFinder commits yet |
-| Sebastian Villegas Calle | Base frontend and backend, first README, offline-backend indicator and mobile/chat bug fixes | `features1`: [389d3ea](https://github.com/Eusse7/Eafinder/commit/389d3ea), [b2c1748](https://github.com/Eusse7/Eafinder/commit/b2c1748), [2490a01](https://github.com/Eusse7/Eafinder/commit/2490a01), [24228aa](https://github.com/Eusse7/Eafinder/commit/24228aa), [d6dda2e](https://github.com/Eusse7/Eafinder/commit/d6dda2e), [d11f07d](https://github.com/Eusse7/Eafinder/commit/d11f07d), [9baf28f](https://github.com/Eusse7/Eafinder/commit/9baf28f) |
-
 ## 3.3 Project Structure
 
 ```text
