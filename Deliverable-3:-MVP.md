@@ -441,32 +441,33 @@ The test is considered passed when these results meet the targets defined in sec
 
 | Metric | Measurement | Target |
 |---|---|---|
-| Task completion rate | Percentage of successfully completed tasks | TODO |
-| Time on task | Time required to complete each task | TODO |
-| Error rate | Number or percentage of errors | TODO |
-| User satisfaction | Likert scale / SUS | TODO |
+| Task completion rate | Percentage of tasks in which the participant obtains an answer **and** identifies the article cited as its source, without help from the evaluator | ≥ 80% of tasks completed without assistance |
+| Time on task | Time from the moment the task is read until the participant states the answer and its source | ≤ 2 minutes per task on average |
+| Error rate | Unsuccessful attempts, questions rephrased because of the interface, and wrongly identified sources | ≤ 1 error per task on average |
+| Answer precision | Percentage of answers that cite the correct article for the question (natural-language interpretation and source citation, US08/US09) | ≥ 80% of answers cite the correct article |
+| User satisfaction | 1–5 Likert scale applied in the post-test questionnaire (section 4.8) | Average score ≥ 4 out of 5 |
 
 ## 4.7 Usability Indicators
 
 ### Learnability
 
-TODO
+Whether a first-time user can ask a question about the Academic Regulations and locate the cited article without prior explanation. It is observed on the first task: if the participant writes a natural-language question in the query field and recognizes the source chips under the answer on the first attempt, learnability is high.
 
 ### Efficiency
 
-TODO
+How quickly and with how few steps the participant reaches an answer and its source. It is measured through the *time on task* and the number of reformulations needed before obtaining a valid answer (related to the "average time" and "resolution rate" indicators defined by the team).
 
 ### Error Prevention and Recovery
 
-TODO
+Whether the interface prevents mistakes and lets the user recover from them: rephrasing an unclear question, correcting a mistyped query, and understanding the limitation message when a question falls outside the Regulations. It is recorded as the number of errors per task and whether the participant recovers without the evaluator's help.
 
 ### Memorability
 
-TODO
+Whether the participant can repeat the query-and-citation flow in later tasks without needing the process explained again. It is observed by comparing the first task with subsequent tasks: if time on task and errors decrease, memorability is adequate.
 
 ### User Satisfaction
 
-TODO
+How clear, useful, and trustworthy the experience feels, including confidence that the cited article actually supports the answer (natural-language interpretation precision). It is captured with the 1–5 Likert scale and the dichotomous question of section 4.8, complemented by the participant's think-aloud comments.
 
 ## 4.8 Scales and Instruments
 
@@ -484,18 +485,22 @@ A 1–5 Likert scale will be used to measure user satisfaction.
 
 ### Additional Instrument
 
-- TODO: SUS / custom questionnaire / observation checklist.
+- **Dichotomous question (Yes/No).** After each task, the participant answers a Yes/No question to record, in binary form, whether the answer was obtained and whether the cited source was identified correctly (for example: *"Did you find the answer to the question?"* and *"Could you identify the article the answer came from?"*). This feeds the task completion rate and answer precision metrics in section 4.6.
+- **Observation checklist.** The evaluator fills a per-task checklist during the session recording completion, time on task, errors, and think-aloud comments, as the qualitative support for the results in sections 4.13–4.14.
 
 ## 4.9 Test Procedure Description
 
-1. Introduction and briefing to the user.
-2. Explanation of the test tasks.
-3. Execution of the tasks by the user.
-4. Observation and collection of usability data.
-5. Recording of completion times and errors.
-6. Post-test questionnaire or interview.
-7. Consolidation of the results.
-8. Analysis of findings and improvement opportunities.
+The session is remote (video call with screen sharing and remote control). The evaluator runs the MVP locally and the participant drives it remotely.
+
+1. **Environment setup (before the session).** The evaluator starts the project following the repository README: backend (`python manage.py runserver`), ingestion of the Academic Regulations (`ingest_document`) and frontend (`npm start`), and confirms the AI provider with `python manage.py check_ai`. A new conversation is opened so no previous questions are visible.
+2. **Introduction and briefing to the user.** The evaluator explains that the product is being evaluated, not the participant, that there are no right or wrong answers, and that the participant may stop at any time.
+3. **Explanation of the test tasks.** The evaluator reads the predefined tasks (section 4.12): asking a question about the Regulations in natural language and identifying the article cited as the source.
+4. **Execution of the tasks by the user.** The participant performs the tasks in order, thinking aloud, without the evaluator indicating how to complete them.
+5. **Observation and collection of usability data.** The evaluator fills the observation checklist, noting task completion, difficulties and think-aloud comments.
+6. **Recording of completion times and errors.** For each task the evaluator records the time on task, the number of errors and whether the cited source was correctly identified.
+7. **Post-test questionnaire or interview.** The participant answers the 1–5 Likert scale and the Yes/No questions (section 4.8), followed by a short satisfaction and improvement interview.
+8. **Consolidation of the results.** The evaluator compiles the per-participant results into the results matrix (sections 4.13–4.14).
+9. **Analysis of findings and improvement opportunities.** The team analyzes the consolidated data against the success metrics (section 4.6) and identifies improvement opportunities.
 
 ## 4.10 Evaluator Role
 
