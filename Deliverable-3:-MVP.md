@@ -157,7 +157,7 @@ The EAFinder brand identity defines the visual elements used to represent the pr
 
 ### Logo
 
-<img width="1024" height="1024" alt="Image" src="https://github.com/user-attachments/assets/de87dae1-c89a-4fe3-ab49-947d71c81232" />
+<img width="837" height="449" alt="Image" src="https://github.com/user-attachments/assets/f03567e0-6d6a-46ab-92bf-38a87bd67228" />
 
 ### Slogan
 > **"Tu guía sobre el Reglamento Académico de la Universidad EAFIT."**  
