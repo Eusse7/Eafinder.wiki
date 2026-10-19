@@ -159,10 +159,15 @@ The EAFinder brand identity defines the visual elements used to represent the pr
 
 <img width="837" height="449" alt="Image" src="https://github.com/user-attachments/assets/f03567e0-6d6a-46ab-92bf-38a87bd67228" />
 
+### Isotype
+
+<img width="303" height="398" alt="image" src="https://github.com/user-attachments/assets/55649d35-f2eb-4826-80ad-b74e44cb9a00" />
+
+
 ### Slogan
 > **"Tu guía sobre el Reglamento Académico de la Universidad EAFIT."**  
 > *("Your guide to the Academic Regulations of Universidad EAFIT.")*
-> TODO
+
 ## Color Palette
 | *Color* | *Hex Code* | *Usage* |
 | :--- | :--- | :--- |
