@@ -729,6 +729,11 @@ Each member reports:
 <img width="813" height="510" alt="image" src="https://github.com/user-attachments/assets/7d9ab592-de43-454a-b2c4-50bb43e6aeef" />
 
 
+### Se puede observar más detalle de las reuniones en la documentación del equipo de PM:
+
+https://github.com/Eusse7/Eafinder/wiki/PM-Project-Documentation
+
+
 ---
 
 ## 5.3 Sprint Retrospective
