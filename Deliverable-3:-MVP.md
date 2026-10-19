@@ -631,76 +631,171 @@ TODO
 
 # 5. Project Management
 
-## 5.1 Backlog
+## 5.1 Sprint Overview and Backlog
 
-The backlog contains the requirements and user stories addressed by the project. Each item includes its acceptance criteria, current status, associated tasks, and responsible team members.
+The purpose of this sprint was to prepare the EAFinder MVP delivery by updating the architecture and data documentation, defining the corporate image, organizing the repository, preparing the usability and user experience acceptance test, and documenting the team's project-management activities.
 
-| ID | User Story / Requirement | Priority | Sprint | Acceptance Criteria | Tasks | Responsible | Status |
-|---|---|---|---|---|---|---|---|
-| US01 | TODO | Must | Sprint 3 | TODO | TODO | TODO | TODO |
-| US02 | TODO | Must | Sprint 3 | TODO | TODO | TODO | TODO |
-| US03 | TODO | Must | Sprint 3 | TODO | TODO | TODO | TODO |
-| US04 | TODO | Should | Sprint 3 | TODO | TODO | TODO | TODO |
-| US08 | TODO | Must | Sprint 3 | TODO | TODO | TODO | TODO |
+### Sprint Goals
 
-### Sprint 3 Goals
+- Complete the architecture and data documentation.
+- Define and document the EAFinder corporate image.
+- Organize the repository and document how to install and run the project.
+- Prepare the usability and user experience acceptance test.
+- Document the backlog, meetings, responsibilities, and retrospective.
+- Prepare the sprint review and evidence of the MVP progress.
 
-- TODO
-- TODO
-- TODO
+**Backlog of the project: ** https://github.com/users/Eusse7/projects/3/views/6
+
+
+### Work Status
+
+| Work item | Scope | Responsible | Status |
+|---|---|---|---|
+| 1. Architecture & Data | Deployment diagram, component diagram, and data model | Jhon Pulgarin Restrepo | Completed |
+| 2. Corporate Image | Brand identity and visual integration | Andres Eusee Chavarria | Completed |
+| 3. Repository | Repository documentation and execution information | Juan José Garcia Urrego | Completed |
+| 4.1–4.2 | Test system information and general objective | Yesid Hurtado Montoya | Completed |
+| 4.3–4.5 | Evaluation scope, input/output criteria, and user profile | Juan José Garcia Urrego | Completed |
+| 4.6–4.9 | Success metrics, usability indicators, scales/instruments, and test procedure | Juan Esteban Jimenez Cardona | Completed |
+| 4.10–4.11 | Evaluator role and user instructions | Yesid Hurtado Montoya | Completed |
+| 4.12–4.14 | Test tasks, test execution results, and results analysis | Sebastian Villegas Calle | Completed |
+| 4.15 | Conclusions and improvement opportunities | Team review required | To verify |
+| 5. Project Management | Backlog, meetings, retrospective, and sprint tracking | Jhon Pulgarin Restrepo | Completed |
+| 6. Sprint Review | Pitch and functionality demonstration | All team members | To prepare / verify |
+
+---
+
+## 5.1.1 Team Responsibilities
+
+| Team member | Assigned work | Responsibilities |
+|---|---|---|
+| **Jhon Pulgarin Restrepo** | Sections 1 and 5 | Complete the architecture and data documentation; prepare the deployment diagram, component diagram, and data model; document project management, consolidate task status, and organize the delivery plan. |
+| **Andres Eusee Chavarria** | Section 2 | Complete the corporate image section, including the EAFinder brand identity and its visual integration into the product interfaces. |
+| **Juan José Garcia Urrego** | Section 3 and sections 4.3–4.5 | Complete the repository section and document the evaluation scope, input/output criteria, and user profile for the usability test. |
+| **Juan Esteban Jimenez Cardona** | Sections 4.6–4.9 | Define success metrics, usability indicators, scales and instruments, and the test procedure. |
+| **Yesid Hurtado Montoya** | Sections 4.1, 4.2, 4.10, and 4.11 | Document the test information and objective, define the evaluator's role, and prepare instructions for test participants. |
+| **Sebastian Villegas Calle** | Sections 4.12–4.14 | Define usability test tasks, record test execution results, and analyze findings and usability issues. |
+
+### Collaboration and Review
+
+- Each responsible member prepares and checks the assigned sections.
+- Team members review consistency between architecture, interface, repository, and usability-test documentation.
+- Missing evidence, unresolved sections, or changes in status are reported to the team.
+- The team performs a final review before submitting the Wiki.
+
+---
 
 ## 5.2 Weekly Meetings
 
-The team conducts weekly meetings to monitor project progress and identify obstacles.
+The team uses weekly meetings to review progress, coordinate dependencies, identify blockers, and update the GitHub Project board.
 
 Each member reports:
 
-- What did I do last week?
-- What am I going to do this week?
-- Are there any obstacles in the way?
+1. What did I do last week?
+2. What am I going to do this week?
+3. Are there any obstacles in the way?
 
-| Team Member | What did I do last week? | What am I going to do this week? | Obstacles |
+| Team member | Progress / work completed | Next action | Obstacles |
 |---|---|---|---|
-| Andres Eusee Chavarria | TODO | TODO | TODO |
-| Jhon Pulgarin Restrepo | TODO | TODO | TODO |
-| Juan Esteban Jimenez Cardona | TODO | TODO | TODO |
-| Juan José Garcia Urrego | TODO | TODO | TODO |
-| Yesid Hurtado Montoya | TODO | TODO | TODO |
-| Sebastian Villegas Calle | TODO | TODO | TODO |
+| **Jhon Pulgarin Restrepo** | Completed sections 1 and 5: Architecture & Data and Project Management. | Review consistency across the Wiki and confirm that delivery sections and evidence are linked. | Ensuring diagrams and descriptions match the actual implementation. |
+| **Andres Eusee Chavarria** | Completed section 2: Corporate Image. | Verify that branding is applied consistently in product interfaces and screenshots. | Confirming that visual assets reflect the current MVP. |
+| **Juan José Garcia Urrego** | Completed section 3: Repository, and sections 4.3–4.5: evaluation scope, criteria, and user profile. | Check that repository instructions match the project and the test plan reflects intended users. | Verifying repository details and keeping the test scope realistic. |
+| **Juan Esteban Jimenez Cardona** | Completed sections 4.6–4.9: success metrics, usability indicators, scales/instruments, and test procedure. | Check that metrics and instruments can be applied consistently. | Defining measurable targets and collecting comparable results. |
+| **Yesid Hurtado Montoya** | Completed sections 4.1, 4.2, 4.10, and 4.11: test information/objective, evaluator role, and user instructions. | Check that the test introduction and instructions are clear. | Ensuring participants understand tasks without being guided toward specific answers. |
+| **Sebastian Villegas Calle** | Completed sections 4.12–4.14: test tasks, execution results, and analysis. | Verify that results are supported by observations and identify improvement opportunities. | Ensuring test results are complete and accurately reflect the sessions performed. |
 
-### Product Owner Meetings
+### Meeting Records
 
-| Date | Meeting Objective | Participants | Decisions / Follow-up Activities |
-|---|---|---|---|
-| TODO | TODO | TODO | TODO |
+| Date | Participants | Topics discussed | 
+|---|---|---|
+| 30/09/2026 | PM Team and Eafinder Team | Review delivery sections and sprint progress |
+| 14/10/2026 | PM Team and Eafinder Team | Review usability test and evidence | 
 
-### Project Manager Follow-up
+<img width="871" height="600" alt="image" src="https://github.com/user-attachments/assets/40023e22-4abe-4416-9224-73507e4bb8bc" />
 
-| Date | Activity | Participants | Results / Follow-up |
-|---|---|---|---|
-| TODO | TODO | TODO | TODO |
 
-## 5.3 Retrospective
+<img width="883" height="600" alt="image" src="https://github.com/user-attachments/assets/bee4b647-e3c0-40ec-b85c-e6c64c46f588" />
 
-The Sprint Retrospective is conducted after the Sprint Review.
+<img width="813" height="510" alt="image" src="https://github.com/user-attachments/assets/7d9ab592-de43-454a-b2c4-50bb43e6aeef" />
+
+
+---
+
+## 5.4 Sprint Retrospective
+
+The retrospective reviews the team's working process and identifies practices to maintain, introduce, or discontinue in the next sprint.
 
 ### Continue Doing
 
-- TODO
-- TODO
-- TODO
+- Divide the delivery into clearly defined sections and assign an owner to each section.
+- Use the GitHub Project board to track progress and outstanding work.
+- Maintain communication when one section depends on another.
+- Keep architecture, repository, and usability documentation together in the project Wiki.
+- Review delivery requirements before submission.
 
 ### Start Doing
 
-- TODO
-- TODO
-- TODO
+- Record meeting dates, participants, decisions, and action items consistently.
+- Define acceptance criteria and evidence for each backlog item before implementation.
+- Review completed sections as a team, not only individually.
+- Verify that diagrams match the current software architecture and implementation.
+- Run usability tests using a consistent procedure and record task times, errors, and participant feedback.
+- Reserve time for a final review of the Wiki, repository instructions, screenshots, and sprint-review presentation.
 
 ### Stop Doing
 
-- TODO
-- TODO
-- TODO
+- Leaving meeting records or evidence until the end of the sprint.
+- Treating a section as validated merely because its first draft is complete.
+- Leaving placeholder values in the final submission.
+- Updating documentation without checking whether it matches the current MVP.
+- Leaving unresolved responsibilities or statuses on the project board.
+
+---
+
+## 5.5 Backlog and Status Tracking
+
+| ID | Backlog item | Priority | Sprint | Responsible | Status |
+|---|---|---|---|---|---|
+| D3-01 | Architecture & Data documentation | Must | Current sprint | Jhon Pulgarin Restrepo | Completed |
+| D3-02 | Corporate Image | Must | Current sprint | Andres Eusee Chavarria | Completed |
+| D3-03 | Repository documentation | Must | Current sprint | Juan José Garcia Urrego | Completed |
+| D3-04 | Usability test scope, criteria, and user profile | Must | Current sprint | Juan José Garcia Urrego | Completed |
+| D3-05 | Usability metrics, indicators, instruments, and procedure | Must | Current sprint | Juan Esteban Jimenez Cardona | Completed |
+| D3-06 | Test information, objective, evaluator role, and user instructions | Must | Current sprint | Yesid Hurtado Montoya | Completed |
+| D3-07 | Test tasks, execution results, and results analysis | Must | Current sprint | Sebastian Villegas Calle | Completed |
+| D3-08 | Conclusions and improvement opportunities | Must | Current sprint | Team review | To verify |
+| D3-09 | Sprint Review pitch and functionality demo | Must | Current sprint | All team members | To prepare / verify |
+| D3-10 | Final review of Wiki, evidence, and repository | Must | Current sprint | All team members | To do / verify |
+
+### Status Definitions
+
+- **To Do:** Work has not started.
+- **In Progress:** Work is underway.
+- **Completed:** The assigned work has been completed.
+- **To Verify:** A final review or supporting evidence is still required.
+- **Blocked:** Progress is prevented by an identified issue.
+
+The GitHub Project board remains the source of truth for current statuses. Update the table and the board together whenever a task status changes.
+
+---
+
+## 5.6 Project Management Evidence
+
+Project-management evidence should demonstrate how the team planned, assigned, monitored, and reviewed the work.
+
+Include the following evidence where available:
+
+- Screenshot of the GitHub Project board showing the backlog and current statuses.
+- Links to relevant GitHub issues or pull requests.
+- Commit history showing each member's contributions.
+- Meeting records with decisions and follow-up actions.
+- Sprint retrospective notes.
+- Evidence that the final review was performed.
+
+> **TODO:** Insert a screenshot of the current GitHub Project board and add links to relevant issues or pull requests.
+
+![EAFinder Project Board](./images/project-board.png)
+
 
 ---
 
