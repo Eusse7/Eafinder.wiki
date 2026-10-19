@@ -192,96 +192,188 @@ The following screenshots demonstrate the integration of the EAFinder brand iden
 <img width="777" height="615" alt="Image" src="https://github.com/user-attachments/assets/81ef87ca-ea20-4a1d-9fa2-db5e05c8f8de" />
 
 ---
-
 # 3. Repository
 
 ## 3.1 GitHub Repository
 
-**Repository:** TODO
+**Repository:** https://github.com/Eusse7/Eafinder
 
-The repository contains the source code, documentation, configuration files, tests, and resources required to run EAFinder.
+The repository contains the source code (Angular frontend and Django backend), configuration templates, tests and run instructions for EAFinder. The MVP code is on the branch [`feat/Sprint01`](https://github.com/Eusse7/Eafinder/tree/feat/Sprint01).
 
 ## 3.2 Team Contributions
 
-Each team member must contribute commits to the repository using descriptive commit messages.
+The table lists the contributions that can be verified in the EAFinder repository history.
 
 | Team Member | Main Contribution | Evidence / Commit |
 |---|---|---|
-| Andres Eusee Chavarria | TODO | TODO |
-| Jhon Pulgarin Restrepo | TODO | TODO |
-| Juan Esteban Jimenez Cardona | TODO | TODO |
-| Juan José Garcia Urrego | TODO | TODO |
-| Yesid Hurtado Montoya | TODO | TODO |
-| Sebastian Villegas Calle | TODO | TODO |
+| Andres Eusee Chavarria | Repository creation, initial README and project vision document | `main`: [79ee9c4](https://github.com/Eusse7/Eafinder/commit/79ee9c4), [1e6a7de](https://github.com/Eusse7/Eafinder/commit/1e6a7de), [66fefe3](https://github.com/Eusse7/Eafinder/commit/66fefe3) |
+| Jhon Pulgarin Restrepo | Pending | No EAFinder commits yet |
+| Juan Esteban Jimenez Cardona | Pending | No EAFinder commits yet |
+| Juan José Garcia Urrego | Sprint 1 integration: RAG chatbot with Django and Angular (US01, US02, US03, US04, US08) | `feat/Sprint01`: [7506904](https://github.com/Eusse7/Eafinder/commit/7506904) |
+| Yesid Hurtado Montoya | Pending | No EAFinder commits yet |
+| Sebastian Villegas Calle | Base frontend and backend, first README, offline-backend indicator and mobile/chat bug fixes | `features1`: [389d3ea](https://github.com/Eusse7/Eafinder/commit/389d3ea), [b2c1748](https://github.com/Eusse7/Eafinder/commit/b2c1748), [2490a01](https://github.com/Eusse7/Eafinder/commit/2490a01), [24228aa](https://github.com/Eusse7/Eafinder/commit/24228aa), [d6dda2e](https://github.com/Eusse7/Eafinder/commit/d6dda2e), [d11f07d](https://github.com/Eusse7/Eafinder/commit/d11f07d), [9baf28f](https://github.com/Eusse7/Eafinder/commit/9baf28f) |
 
 ## 3.3 Project Structure
 
 ```text
-EAFinder/
-│
-├── frontend/
-│   └── ...
+Eafinder/
 ├── backend/
-│   └── ...
-├── knowledge_base/
-│   └── ...
-├── docs/
-│   └── ...
-├── tests/
-│   └── ...
-├── requirements.txt
+│   ├── chats/              # conversations, messages and cited sources (REST API)
+│   ├── knowledge/          # documents, chunks, RAG pipeline and ingestion
+│   │   ├── services/       # ai_provider · chunker · retriever · indexer · rag
+│   │   └── management/commands/
+│   │       ├── ingest_document.py   # indexes the Academic Regulations
+│   │       └── check_ai.py          # AI provider diagnostics
+│   ├── config/             # settings, urls, cors
+│   ├── manage.py
+│   ├── requirements.txt    # backend libraries
+│   └── .env.example        # configuration template
+├── frontend/               # Angular application
+│   └── src/app/
+│       ├── core/           # API, session and state services
+│       ├── layout/         # sidebar, top bar, query composer
+│       └── pages/          # welcome screen and conversation
+├── docs/                   # document to index (not versioned)
+├── requirements.txt        # references backend/requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-> Update this structure according to the actual repository.
-
 ## 3.4 Requirements.txt
 
-The `requirements.txt` file contains all libraries required to install and execute the application.
+The backend libraries are listed in `backend/requirements.txt`. The root `requirements.txt` references it, so the installation works from either folder.
+
+**`requirements.txt` (root)**
 
 ```text
-TODO
+-r backend/requirements.txt
 ```
+
+**`backend/requirements.txt`**
+
+```text
+Django==6.1.1
+djangorestframework==3.18.1
+django-cors-headers==4.9.0
+django-environ==0.14.0
+
+# HTTP client for the AI provider
+httpx==0.28.1
+
+# Text extraction from institutional documents
+pypdf==6.18.1
+python-docx==1.2.0
+```
+
+The frontend dependencies (Angular 21, RxJS, TypeScript) are declared in `frontend/package.json` and installed with `npm install`.
 
 ## 3.5 README
 
-The README contains the instructions required to configure and execute EAFinder.
+The [README](https://github.com/Eusse7/Eafinder/blob/feat/Sprint01/README.md) contains the instructions to configure and run EAFinder.
 
 ### Prerequisites
 
-- TODO
-- TODO
-- TODO
+- Python 3.12 or higher (required by Django 6.1)
+- Node.js 20.19+, 22.12+ or 24+ (required by Angular 21)
+- An API key from the AI provider (Gemini from Google AI Studio, or OpenAI)
 
 ### Installation
 
+**Backend (Windows PowerShell)**
+
+```powershell
+git clone https://github.com/Eusse7/Eafinder.git
+cd Eafinder
+git checkout feat/Sprint01
+cd backend
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env
+```
+
+**Backend (macOS / Linux)**
+
 ```bash
-git clone TODO
-cd EAFinder
-TODO
+git clone https://github.com/Eusse7/Eafinder.git
+cd Eafinder
+git checkout feat/Sprint01
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+```
+
+**Frontend**
+
+```bash
+cd frontend
+npm install
 ```
 
 ### Configuration
 
+Edit `backend/.env` and set the AI provider key:
+
 ```text
-TODO
+AI_PROVIDER=gemini
+AI_API_KEY=<your key>
 ```
+
+`backend/.env` and `backend/.venv/` are in `.gitignore`; the key is never uploaded to the repository.
 
 ### Execution
 
 ```bash
-TODO
+# 1. Backend (from backend/, with the virtual environment active)
+python manage.py migrate
+python manage.py runserver            # http://localhost:8000
+
+# 2. Index the Academic Regulations (once)
+python manage.py ingest_document ../docs/reglamento.pdf \
+  --title "Reglamento Académico de los programas de pregrado" \
+  --doc-version 2025-1
+
+# 3. Frontend (from frontend/)
+npm start                             # http://localhost:4200
+
+# Tests (from backend/)
+python manage.py test
 ```
 
 ### Parameters
 
-| Parameter | Description | Required |
+**Environment variables (`backend/.env`)**
+
+| Parameter | Description | Required | Default |
+|---|---|---|---|
+| `AI_PROVIDER` | AI provider: `gemini` or `openai` | No | `gemini` |
+| `AI_API_KEY` | AI provider key | **Yes** | — |
+| `AI_CHAT_MODEL` | Model that generates the answers | No | Provider default |
+| `AI_EMBEDDING_MODEL` | Model that computes the embeddings | No | Provider default |
+| `AI_MAX_OUTPUT_TOKENS` | Maximum tokens per answer | No | `2048` |
+| `AI_THINKING_LEVEL` | Model reasoning: `minimal`, `low`, `medium` or `high` | No | `low` |
+| `AI_EMBED_BATCH_SIZE` | Chunks per embedding request | No | `10` |
+| `RAG_TOP_K` | Articles passed to the model as context | No | `4` |
+| `RAG_MIN_RELEVANCE` | Minimum similarity to answer (hallucination control) | No | `0.55` |
+| `DJANGO_DEBUG` | Django debug mode | No | `True` |
+| `DJANGO_SECRET_KEY` | Django secret key (required in production) | No | Development key |
+| `DJANGO_ALLOWED_HOSTS` | Allowed hosts, comma-separated | No | `localhost,127.0.0.1` |
+| `CORS_ALLOWED_ORIGINS` | Allowed frontend origins, comma-separated | No | `http://localhost:4200,http://127.0.0.1:4200` |
+
+**`manage.py` commands**
+
+| Command | Parameters | Description |
 |---|---|---|
-| TODO | TODO | TODO |
+| `migrate` | — | Creates or updates the database tables |
+| `runserver` | `[port]` (optional, default `8000`) | Starts the backend |
+| `ingest_document` | `path` (required), `--title` (required), `--doc-version` (default `1`), `--source-url`, `--retire-previous` | Indexes an institutional document (`.pdf`, `.docx`, `.txt` or `.md`) |
+| `check_ai` | — | Checks the connection with the AI provider (embeddings and generation) |
+| `createsuperuser` | — | Creates a user for the Django admin |
+| `test` | — | Runs the backend tests without calling the external provider |
 
 ---
-
 # 4. Usability & User Experience Acceptance Test
 
 ## 4.1 System Information
@@ -297,16 +389,17 @@ The objective of the usability and user experience acceptance test is to evaluat
 
 ### Functionalities / Modules to Evaluate
 
-- TODO
-- TODO
-- TODO
-- TODO
+- **Natural-language query (US01, US08):** the user writes a question about the Academic Regulations in the query field and sends it.
+- **Answer with source citation (US09):** the user reads the answer and identifies the article of the Regulations it comes from through the source chips shown under the answer.
 
 ### Out of Scope Functionalities
 
-- TODO
-- TODO
-- TODO
+- Welcome screen suggestion cards and links to institutional portals.
+- Conversation history in the sidebar (new conversation, reopen and delete conversations).
+- Behavior for questions not covered by the Regulations (limitation message and referral to the official channel).
+- Knowledge base maintenance: document ingestion (`ingest_document`), Django admin and re-indexing.
+- AI provider diagnostics (`check_ai`) and the backend connection indicator.
+- Mobile view.
 
 ## 4.4 Input and Output Criteria
 
@@ -314,40 +407,43 @@ The objective of the usability and user experience acceptance test is to evaluat
 
 The following conditions must be met before executing the test:
 
-- End-user participant available.
-- Device with a modern web browser.
-- Internet connection.
-- EAFinder MVP available and operational.
-- Predefined test tasks.
-- Test data or questions prepared in advance.
-- Observation and measurement instruments prepared.
+- **Modality:** remote session through a video call with screen sharing and remote control enabled.
+- **Evaluator's computer:** EAFinder MVP running locally — backend (Django, `http://localhost:8000`) and frontend (Angular, `http://localhost:4200`) — in a desktop web browser.
+- **Knowledge base:** Academic Regulations indexed with `ingest_document`, and `python manage.py check_ai` completed without errors before the session.
+- **Clean state:** a new conversation is started for each participant, so no previous questions are visible.
+- **Participant:** computer with a stable internet connection, microphone and the video call application installed.
+- **No test accounts:** the MVP does not require login.
+- **Test material prepared in advance:** predefined tasks (section 4.12), questions about the Regulations whose answering article is known by the evaluator, observation sheet and post-test questionnaire (section 4.8).
+- **Time tracking:** a timer to record the time on each task.
 
 ### Output Criteria
 
-The test results will be considered according to the defined usability metrics:
+The test produces, for each participant and task:
 
-- Task completion rate.
-- Time required to complete each task.
-- Number of errors or unsuccessful attempts.
-- User satisfaction score.
-- Qualitative observations and reported difficulties.
+- **Task completion:** whether the participant obtained an answer to the question and identified the article cited as its source.
+- **Time on task:** time from the moment the task is read until the participant states the answer and its source.
+- **Errors:** unsuccessful attempts, rephrased questions caused by the interface, and wrongly identified sources.
+- **Satisfaction:** scores of the post-test questionnaire (section 4.8).
+- **Qualitative findings:** think-aloud comments, observed difficulties and suggestions.
+
+The test is considered passed when these results meet the targets defined in section 4.6 (Success Metrics).
 
 ## 4.5 User Profile Definition
 
 ### Type of User to Evaluate
 
-- Primary target: EAFIT student / end user.
-- Secondary target: TODO
+- **Primary target:** EAFIT undergraduate student who needs to look up rules or procedures of the Academic Regulations.
+- **Secondary target:** applicant or newly admitted student who is not yet familiar with the Academic Regulations.
 
 ### Relevant User Characteristics
 
 | Characteristic | Definition |
 |---|---|
-| Age range | TODO |
-| Technical skills level | TODO |
-| Experience with similar systems | TODO |
-| Context of use | TODO |
-| Device | TODO |
+| Age range | 16–25 years |
+| Technical skills level | Basic to medium: uses web pages and apps daily; no programming knowledge required |
+| Experience with similar systems | Not required; prior use of chatbots or AI assistants is recorded in each participant's profile |
+| Context of use | Remote session, from the participant's home or another place with internet access |
+| Device | Desktop web browser on the evaluator's computer, controlled remotely through the video call |
 
 ## 4.6 Success Metrics
 
