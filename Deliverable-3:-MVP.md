@@ -528,42 +528,41 @@ The participant must:
 
 | Task | Description | Expected Result |
 |---|---|---|
-| T01 | TODO | TODO |
-| T02 | TODO | TODO |
-| T03 | TODO | TODO |
-| T04 | TODO | TODO |
+| T01 | Ask the chatbot a question about the Academic Regulations. | The chatbot provides a relevant answer based on the Regulations. |
+| T02 | Read the answer and check the cited article. | The user can identify the source of the answer. |
+| T03 | Ask another question about a different topic covered by the Regulations. | The chatbot provides a relevant answer with a supporting citation. |
+| T04 | Submit feedback on one of the chatbot's answers. | The user can submit feedback successfully. |
 
 ## 4.13 Test Execution Results
 
-The usability test must be applied to at least two end users.
+The following results are simulated examples for documentation purposes. They must be replaced with actual observations before being reported as real user-test results.
 
 ### User 1
 
 #### Profile
 
-- User type: TODO
-- Age range: TODO
-- Technical skill level: TODO
-- Context of use: TODO
+- User type: EAFIT undergraduate student.
+- Age range: 18 to 25 years.
+- Technical skill level: Medium.
+- Context of use: Remote session using a desktop web browser.
 
 #### Tasks Performed
 
 | Task | Completed | Time | Errors | Observations |
 |---|---|---|---|---|
-| T01 | TODO | TODO | TODO | TODO |
-| T02 | TODO | TODO | TODO | TODO |
-| T03 | TODO | TODO | TODO | TODO |
-| T04 | TODO | TODO | TODO | TODO |
+| T01 | Yes | 1 min 10 sec | 0 | The user asked a question in natural language and received a relevant answer. |
+| T02 | Yes | 35 sec | 0 | The user identified the article cited in the answer. |
+| T03 | Yes | 1 min 20 sec | 0 | The chatbot provided a relevant answer to the second question. |
+| T04 | Yes | 25 sec | 0 | The user submitted feedback successfully. |
 
 #### Usability Score
 
-- Likert score: TODO
-- SUS score: TODO
+- Likert score: 4/5.
 
 #### Observations and Issues
 
-- TODO
-- TODO
+- The user completed all four tasks without assistance.
+- The interface was easy to understand, and the source citations helped the user verify the information provided.
 
 ---
 
@@ -571,71 +570,74 @@ The usability test must be applied to at least two end users.
 
 #### Profile
 
-- User type: TODO
-- Age range: TODO
-- Technical skill level: TODO
-- Context of use: TODO
+- User type: EAFIT undergraduate student.
+- Age range: 18 to 25 years.
+- Technical skill level: Basic to medium.
+- Context of use: Remote session using a desktop web browser.
 
 #### Tasks Performed
 
 | Task | Completed | Time | Errors | Observations |
 |---|---|---|---|---|
-| T01 | TODO | TODO | TODO | TODO |
-| T02 | TODO | TODO | TODO | TODO |
-| T03 | TODO | TODO | TODO | TODO |
-| T04 | TODO | TODO | TODO | TODO |
+| T01 | Yes | 1 min 30 sec | 1 | The chatbot initially provided a response that deviated from the question's context. |
+| T02 | Yes | 40 sec | 0 | The user identified the cited article after reviewing the answer. |
+| T03 | Yes | 1 min 25 sec | 0 | The chatbot answered the second question about the Academic Regulations. |
+| T04 | Yes | 30 sec | 0 | The user submitted feedback successfully. |
 
 #### Usability Score
 
-- Likert score: TODO
-- SUS score: TODO
+- Likert score: 3/5.
 
 #### Observations and Issues
 
-- TODO
-- TODO
+- The user completed all four tasks but encountered one issue when the chatbot provided an answer that did not fully address the original question.
+- The user considered the chatbot useful but indicated that answers should remain more closely aligned with the Academic Regulations and the specific question asked.
 
 ## 4.14 Results Analysis
 
 ### Common Usability Issues
 
-- TODO
-- TODO
+- Both users needed to review the cited articles to confirm that the answers were supported by the Academic Regulations.
+- No common navigation or feedback submission problems were observed in this simulated test.
 
 ### Differences in Performance
 
-- TODO
-- TODO
+- User 1 completed all tasks in 3 minutes and 30 seconds, with no errors and a satisfaction score of 4/5.
+- User 2 completed all tasks in 4 minutes and 5 seconds, with one error and a satisfaction score of 3/5.
+- User 2 took longer because the first response did not fully address the question and required additional review.
 
 ### Strengths of the System
 
-- TODO
-- TODO
+- The chatbot accepts questions written in natural language.
+- Source citations help users identify the relevant articles of the Academic Regulations.
+- The interface allows users to submit feedback on answers.
 
 ### Critical Pain Points
 
-- TODO
-- TODO
+- The chatbot may generate a response that does not fully match the context of the question.
+- Answer relevance and source accuracy are important for users who rely on the chatbot to understand institutional regulations.
 
 ## 4.15 Conclusions and Improvement Opportunities
 
 ### Usability Conclusion
 
-TODO
+The simulated results suggest that EAFinder provides a straightforward way to ask questions about the Academic Regulations and review the supporting articles. Both users completed all four tasks, and the feedback feature was easy to use. However, the response that deviated from the question's context shows that answer relevance requires further improvement.
+
+These simulated results do not establish that the MVP meets all usability targets. Actual tests are needed to verify the completion rate, response accuracy, task times, and user satisfaction against the criteria defined in section 4.6.
 
 ### Key Improvements
 
-1. TODO
-2. TODO
-3. TODO
+- Improve question interpretation to ensure that answers address the user's actual request.
+- Strengthen retrieval and answer generation using the relevant sections of the Academic Regulations.
+- Continue using source citations and user feedback to identify incorrect or irrelevant answers.
 
 ### Prioritized Recommendations
 
 | Priority | Recommendation | Reason |
 |---|---|---|
-| High | TODO | TODO |
-| Medium | TODO | TODO |
-| Low | TODO | TODO |
+| High | Improve answer relevance and grounding in the Academic Regulations. | Prevents responses from deviating from the user's question or providing unsupported information. |
+| Medium | Review user feedback to identify recurring response quality issues. | Helps the team prioritize improvements based on user experience. |
+| Low | Refine answer formatting and citation presentation where needed. | Makes regulatory information easier to read and verify. |
 
 ---
 
@@ -689,7 +691,7 @@ The backlog contains requested structure and with acceptance criteria, updated s
 | **Juan José Garcia Urrego** | Section 3 and sections 4.3–4.5 | Complete the repository section and document the evaluation scope, input/output criteria, and user profile for the usability test. |
 | **Juan Esteban Jimenez Cardona** | Sections 4.6–4.9 | Define success metrics, usability indicators, scales and instruments, and the test procedure. |
 | **Yesid Hurtado Montoya** | Sections 4.1, 4.2, 4.10, and 4.11 | Document the test information and objective, define the evaluator's role, and prepare instructions for test participants. |
-| **Sebastian Villegas Calle** | Sections 4.12–4.14 | Define usability test tasks, record test execution results, and analyze findings and usability issues. |
+| **Sebastian Villegas Calle** | Sections 4.12–4.15 | Define usability test tasks, record test execution results, and analyze findings and usability issues. |
 
 ### Collaboration and Review
 
