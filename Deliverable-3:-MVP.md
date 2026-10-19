@@ -179,7 +179,7 @@ The following screenshots demonstrate the integration of the EAFinder brand iden
 
 ### Main Chat Interface
 
-<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/b519d419-388e-459a-afc7-a30f51bf0e2a" />
+<img width="2552" height="1267" alt="Image" src="https://github.com/user-attachments/assets/f31158b7-d921-4287-8430-f5afc1c7b220" />
 
 
 
@@ -189,7 +189,7 @@ The following screenshots demonstrate the integration of the EAFinder brand iden
 
 ### Other Interface
 
-<img width="777" height="615" alt="Image" src="https://github.com/user-attachments/assets/81ef87ca-ea20-4a1d-9fa2-db5e05c8f8de" />
+<img width="757" height="634" alt="Image" src="https://github.com/user-attachments/assets/16466003-f835-44ba-8a9a-2914b74ccb6a" />
 
 ---
 # 3. Repository
