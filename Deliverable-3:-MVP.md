@@ -160,9 +160,10 @@ The EAFinder brand identity defines the visual elements used to represent the pr
 ![EAFinder Logo](./images/eafinder-logo.png)
 
 ### Slogan
-
+> **"Tu guía sobre el Reglamento Académico de la Universidad EAFIT."**  
+> *("Your guide to the Academic Regulations of Universidad EAFIT.")*
 > TODO
-
+## Color Palette
 | *Color* | *Hex Code* | *Usage* |
 | :--- | :--- | :--- |
 | **Primary (Institutional Dark Navy)** | `#0F172A` / `#1E293B` | Main headings (*"Hola, soy EAFinder"*), EAFIT brand badge text, and primary card titles. |
