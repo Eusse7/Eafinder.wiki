@@ -185,7 +185,7 @@ The following screenshots demonstrate the integration of the EAFinder brand iden
 
 ### Conversation Interface
 
-<img width="2323" height="1243" alt="Image" src="https://github.com/user-attachments/assets/7d44fc6e-212d-432a-acd0-c1f7a2f2f827" />
+<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/7d44fc6e-212d-432a-acd0-c1f7a2f2f827" />
 
 ### Other Interface
 
